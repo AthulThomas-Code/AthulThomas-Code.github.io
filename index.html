@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Athul Thomas — Physicist | Bioelectrics & Quantitative MRI</title>
+  <meta name="description" content="Academic CV and Research Portfolio of Dr. Athul Thomas (Dr. rer. medic., RWTH Aachen University) — Bioelectrics, Bioimpedance, Quantitative MRI, and Computational Modelling." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --border: #e2e8f0;
+      --radius: 12px;
+      --max-w: 960px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .nav-brand {
+      font-weight: 700;
+      color: var(--text);
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
+
+    /* Layout */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .hero-avatar {
+      width: 136px;
+      height: 136px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 3px solid var(--accent-soft);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+      flex-shrink: 0;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+    .hero-degree {
+      font-size: 1.05rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    .hero-keywords {
+      color: var(--muted);
+      font-weight: 500;
+      margin-bottom: 0.35rem;
+    }
+    .hero-location {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.5rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.9rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn:hover {
+      background: var(--accent-soft);
+      border-color: #bfdbfe;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover {
+      background: #1e40af;
+      border-color: #1e40af;
+      color: #ffffff;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+    .highlight-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .highlight-item strong {
+      display: block;
+      color: var(--text);
+      font-size: 0.95rem;
+      margin-bottom: 0.15rem;
+    }
+
+    /* Sections */
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+    }
+    section h2 {
+      font-size: 1.25rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      padding-bottom: 0.55rem;
+      margin-bottom: 1.15rem;
+      border-bottom: 2px solid var(--accent-soft);
+    }
+
+    /* Timeline / Entries */
+    .entry {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      gap: 1rem;
+      padding-bottom: 1.15rem;
+      margin-bottom: 1.15rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .entry:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .entry-date {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      padding-top: 0.15rem;
+    }
+    .entry-title {
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+    .entry-org {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+    }
+    .entry ul {
+      margin-top: 0.35rem;
+      padding-left: 1.15rem;
+    }
+    .entry li {
+      margin-bottom: 0.3rem;
+      font-size: 0.94rem;
+      color: #334155;
+    }
+
+    /* Publications */
+    .pub-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.12rem 0.5rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-left: 0.35rem;
+      vertical-align: middle;
+    }
+    .pub-text {
+      font-size: 0.95rem;
+      color: #1e293b;
+    }
+    .pub-note {
+      margin-top: 1rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.9rem;
+    }
+    .skill-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.9rem 1rem;
+    }
+    .skill-card h3 {
+      font-size: 0.92rem;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+    .skill-card p {
+      font-size: 0.9rem;
+      color: #334155;
+    }
+
+    /* Referees */
+    .ref-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .ref-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.15rem;
+      font-size: 0.92rem;
+    }
+    .ref-card strong { display: block; font-size: 0.98rem; margin-bottom: 0.2rem; }
+
+    footer {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+      padding-top: 1rem;
+    }
+
+    @media (max-width: 680px) {
+      .hero, section { padding: 1.35rem; }
+      .hero-top { flex-direction: column; align-items: flex-start; gap: 1rem; }
+      .hero-avatar { width: 110px; height: 110px; }
+      .hero h1 { font-size: 1.75rem; }
+      .entry { grid-template-columns: 1fr; gap: 0.25rem; }
+    }
+
+    @media print {
+      nav, .btn-print { display: none !important; }
+      body { background: #fff; font-size: 13px; }
+      main { padding: 0; max-width: 100%; }
+      .hero, section { box-shadow: none; border: none; padding: 0.75rem 0; margin-bottom: 0.5rem; }
+      .hero-avatar { width: 96px; height: 96px; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-brand">Dr. Athul Thomas</div>
+      <div class="nav-links">
+        <a href="#profile">Profile</a>
+        <a href="#contributions">Contributions</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#publications">Publications</a>
+        <a href="#methods">Methods</a>
+        <a href="#referees">Referees</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-top">
+        <img
+          src="181074641.jpg"
+          alt="Dr. Athul Thomas"
+          class="hero-avatar"
+          onerror="this.onerror=null;this.src='https://github.com/AthulThomas-Code.png';"
+        />
+        <div>
+          <h1>Dr. Athul Thomas</h1>
+          <div class="hero-degree">Dr. rer. medic. (Doctor of Theoretical Medicine, PhD-equivalent) · RWTH Aachen University, 2026</div>
+          <div class="hero-keywords">Physicist · Bioelectrics · Bioimpedance · Quantitative MRI · Computational Modelling</div>
+          <div class="hero-location">India · Open to relocation · Indian citizen (EU/Swiss work permit required)</div>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:athulths@gmail.com">Email: athulths@gmail.com</a>
+        <a class="btn" href="https://orcid.org/0000-0001-9883-1045" target="_blank" rel="noopener">ORCID</a>
+        <a class="btn" href="https://www.scopus.com/authid/detail.uri?authorId=57205099732" target="_blank" rel="noopener">Scopus</a>
+        <a class="btn" href="https://www.linkedin.com/in/athul-thomas" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/AthulThomas-Code" target="_blank" rel="noopener">GitHub</a>
+        <button class="btn btn-print" onclick="window.print()">Print / Save PDF</button>
+      </div>
+
+      <div class="highlights">
+        <div class="highlight-item">
+          <strong>4 Peer-Reviewed Papers</strong>
+          2 first-author, 1 shared-first author
+        </div>
+        <div class="highlight-item">
+          <strong>MSCA Doctoral Fellow</strong>
+          Clinic–industry project (Uniklinik RWTH Aachen &amp; Philips Research)
+        </div>
+        <div class="highlight-item">
+          <strong>Impedance Spectroscopy</strong>
+          Experimental &amp; modelling expertise since 2017
+        </div>
+        <div class="highlight-item">
+          <strong>Oral Presentation</strong>
+          4th World Congress on Electroporation (2022)
+        </div>
+      </div>
+    </header>
+
+    <!-- RESEARCH PROFILE -->
+    <section id="profile">
+      <h2>Research Profile</h2>
+      <p>
+        Physicist studying how living tissue responds to pulsed electric fields, and how to measure that response reliably.
+        As a Marie Skłodowska-Curie doctoral fellow in an interdisciplinary clinic–industry project (Uniklinik RWTH Aachen and Philips Research),
+        I combined electrochemical impedance spectroscopy, quantitative MRI and finite-element modelling in plant-based tissue models of irreversible electroporation.
+        This builds on earlier work on dielectric materials, impedance analysis and sensors.
+        My next aim: predictive, uncertainty-aware monitoring of electric-field therapies such as irreversible electroporation and pulsed field ablation.
+      </p>
+    </section>
+
+    <!-- KEY CONTRIBUTIONS -->
+    <section id="contributions">
+      <h2>Key Contributions</h2>
+      <div class="entry">
+        <div class="entry-date">2025</div>
+        <div>
+          <div class="entry-title">Pulse parameters and tissue conductivity <span class="pub-badge">Appl. Sci. 2025</span></div>
+          <p class="pub-text">Built a four-point coaxial impedance probe and mapped how voltage, pulse number, width and interval change tissue conductivity from 1 Hz to 5 MHz; the treated–untreated contrast was maximal at 1 kHz, informing frequency choice for impedance imaging and inputs for treatment models.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">2023</div>
+        <div>
+          <div class="entry-title">MRI of the electroporated zone <span class="pub-badge">Bioelectrochemistry 2023</span></div>
+          <p class="pub-text">Identified FLAIR as the sequence with the best lesion contrast in plant tissue at 1.5 T and T1 as the most sensitive parameter (T1 fell by 29%), giving a non-destructive, volumetric read-out of lesion size.</p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">2023</div>
+        <div>
+          <div class="entry-title">Plant models to reduce animal experiments <span class="pub-badge">Sci. Prog. 2023</span></div>
+          <p class="pub-text">Co-developed plant-based models for evaluating irreversible electroporation and compared lesion geometry with in-vivo swine liver data; organised an online winter school on electroporation (ElectroPros 2023) for early-career researchers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH EXPERIENCE -->
+    <section id="experience">
+      <h2>Research Experience &amp; Fellowships</h2>
+      <div class="entry">
+        <div class="entry-date">08/2024 – 08/2026</div>
+        <div>
+          <div class="entry-title">Doctoral Researcher (Thesis Completion)</div>
+          <div class="entry-org">RWTH Aachen University, Germany (remote from India since 01/2026)</div>
+          <ul>
+            <li>Completed data analysis and dissertation; first-author paper in <em>Applied Sciences</em> (2025); doctoral examination 12 Aug 2026.</li>
+            <li>Built Python tools for validated spectral and impedance data analysis (grouped cross-validation, bootstrap confidence intervals, conformal prediction; 16 automated tests), public release in preparation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">01/2020 – 07/2024</div>
+        <div>
+          <div class="entry-title">Research Associate · Marie Skłodowska-Curie Doctoral Fellow</div>
+          <div class="entry-org">Uniklinik RWTH Aachen, Germany, with research periods at Philips Research, Eindhoven (EU Horizon 2020 Fellowship)</div>
+          <ul>
+            <li><strong>Bioimpedance instrumentation:</strong> Designed and calibrated four-point and open-ended coaxial probes; interpreted EIS spectra with equivalent-circuit models.</li>
+            <li><strong>Quantitative MRI:</strong> Optimised clinical sequences using Weber contrast and T1, T2 and ADC mapping to delineate electroporated tissue.</li>
+            <li><strong>Study design:</strong> Planned multiparametric pulsed-electric-field studies; compared plant-based models with in-vivo animal data.</li>
+            <li><strong>Modelling and image analysis:</strong> Electric-field simulations (COMSOL); volumetric segmentation of hepatic tumours in clinical CT and MRI (3D Slicer).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">06/2019 – 10/2019</div>
+        <div>
+          <div class="entry-title">Technical Assistant</div>
+          <div class="entry-org">JNCASR Bengaluru with Quantum Design India</div>
+          <ul>
+            <li>Cryogenic magneto-transport and time-resolved photoluminescence characterisation of functional thin films.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">03/2018 – 12/2018</div>
+        <div>
+          <div class="entry-title">Project Assistant (Level II)</div>
+          <div class="entry-org">CSIR – National Aerospace Laboratories, Bengaluru, India</div>
+          <ul>
+            <li>Piezoceramic thin films and coatings for structural-health-monitoring sensors in aircraft.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-date">01/2020 – 08/2026</div>
+        <div>
+          <div class="entry-title">Doctorate (Dr. rer. medic.) — <em>magna cum laude</em></div>
+          <div class="entry-org">RWTH Aachen University, Medical Faculty, Germany · Conferred 23 Sep 2026 (oral examination 12 Aug 2026)</div>
+          <ul>
+            <li><strong>Thesis:</strong> <em>Plant-Based Models for the Optimization of Irreversible Electroporation Treatments</em></li>
+            <li>Marie Skłodowska-Curie doctoral fellow (EU Horizon 2020) at Uniklinik RWTH Aachen, with research periods at Philips Research, Eindhoven.</li>
+            <li>Doctoral training: scientific writing (modules 1 and 3), DFG proposal-writing workshop, medical terminology.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">05/2025 – 03/2026</div>
+        <div>
+          <div class="entry-title">Post Graduate Program in Data Science (Online)</div>
+          <div class="entry-org">Great Lakes Executive Learning with UT Austin (Texas Executive Education) · GPA 3.5/4.33</div>
+          <ul>
+            <li>Statistics, predictive modelling, machine learning (random forests, XGBoost), clustering, PCA, generative AI, SQL, Tableau.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">07/2012 – 05/2017</div>
+        <div>
+          <div class="entry-title">Integrated M.Sc. Physics (5 years)</div>
+          <div class="entry-org">Central University of Tamil Nadu, India · First Class with Distinction (CGPA 7.65/10)</div>
+          <ul>
+            <li><strong>Thesis:</strong> Structure and ferroelectric properties of BZT–BCT ceramics; impedance spectroscopy with equivalent-circuit modelling; XRD Rietveld refinement.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+      <h2>Publications (Peer-Reviewed)</h2>
+      <div class="entry">
+        <div class="entry-date">2025</div>
+        <div class="pub-text">
+          <strong>Thomas A</strong>, Lemainque T, Baragona M, Pfeffer J-G, Ritter A. Influence of pulsed electric field parameters on electrical conductivity in <em>Solanum tuberosum</em> measured by electrochemical impedance spectroscopy. <em>Applied Sciences</em> 15(14):7922. <span class="pub-badge">First Author</span><br />
+          <a href="https://doi.org/10.3390/app15147922" target="_blank" rel="noopener">doi.org/10.3390/app15147922</a>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">2023</div>
+        <div class="pub-text">
+          <strong>Thomas A</strong>, Nolte T, Baragona M, Ritter A. Finding an effective MRI sequence to visualise the electroporated area in plant-based models by quantitative mapping. <em>Bioelectrochemistry</em> 153:108463. <span class="pub-badge">First Author</span><br />
+          <a href="https://doi.org/10.1016/j.bioelechem.2023.108463" target="_blank" rel="noopener">doi.org/10.1016/j.bioelechem.2023.108463</a>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">2023</div>
+        <div class="pub-text">
+          Lindelauf KHK<sup>†</sup>, <strong>Thomas A<sup>†</sup></strong>, Baragona M, Jouni A, Nolte T, Pedersoli F, Pfeffer J, Baumann M, Maessen RTH, Ritter A. Plant-based model for the visual evaluation of electroporated area after irreversible electroporation and its comparison to in-vivo animal data. <em>Science Progress</em> 106(1). <span class="pub-badge">Shared First Author</span><br />
+          <a href="https://doi.org/10.1177/00368504231156294" target="_blank" rel="noopener">doi.org/10.1177/00368504231156294</a>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">2019</div>
+        <div class="pub-text">
+          Jayakrishnan AR, Alex KV, <strong>Thomas A</strong>, Silva JPB, Kamakshi K, Dabra N, Sekhar KC, Moreira JA, Gomes MJM. Composition-dependent <em>x</em>Ba(Zr<sub>0.2</sub>Ti<sub>0.8</sub>)O<sub>3</sub>–(1−<em>x</em>)(Ba<sub>0.7</sub>Ca<sub>0.3</sub>)TiO<sub>3</sub> bulk ceramics for high energy storage applications. <em>Ceramics International</em> 45(5):5808–5818. <span class="pub-badge">Co-author</span><br />
+          <a href="https://doi.org/10.1016/j.ceramint.2018.11.250" target="_blank" rel="noopener">doi.org/10.1016/j.ceramint.2018.11.250</a>
+        </div>
+      </div>
+      <p class="pub-note"><sup>†</sup> Shared first authorship · Full publication list and data: <a href="https://orcid.org/0000-0001-9883-1045" target="_blank" rel="noopener">orcid.org/0000-0001-9883-1045</a></p>
+    </section>
+
+    <!-- CONFERENCES -->
+    <section id="conferences">
+      <h2>Conference Presentations &amp; Training</h2>
+      <div class="entry">
+        <div class="entry-date">02/2023</div>
+        <div class="pub-text"><strong>Organiser and Oral Presenter</strong>, Online Winter School on Electroporation (ElectroPros 2023), Aachen.</div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">10/2022</div>
+        <div class="pub-text"><strong>Oral Presentation</strong>, 4th World Congress on Electroporation, Copenhagen: “Finding an effective MRI sequence to visualise the electroporated area in plant-based models by quantitative mapping”.</div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">10/2022</div>
+        <div class="pub-text"><strong>Poster</strong> (with K.H.K. Lindelauf), 4th World Congress on Electroporation, Copenhagen: “Plant-based model for the optical evaluation of electroporated area after IRE and its comparison to in-vivo animal data”.</div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">2020 – 2023</div>
+        <div class="pub-text"><strong>Also attended:</strong> EIT 2023 (Aachen); EBTT 2020 &amp; 2021 (Ljubljana); BioEM 2021 (Ghent); Physics of Living Matter 2021 (Princeton, virtual).</div>
+      </div>
+    </section>
+
+    <!-- METHODS & TOOLS -->
+    <section id="methods">
+      <h2>Methods, Tools &amp; Languages</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Bioimpedance</h3>
+          <p>EIS, equivalent-circuit modelling, four-point and open-ended coaxial probe design and calibration, EIT phantoms, dielectric characterisation</p>
+        </div>
+        <div class="skill-card">
+          <h3>Electroporation</h3>
+          <p>Pulsed-electric-field protocol design, irreversible electroporation, plant-based tissue models, lesion evaluation</p>
+        </div>
+        <div class="skill-card">
+          <h3>Quantitative MRI</h3>
+          <p>Clinical sequence optimisation (1.5 T), T1/T2 relaxometry, ADC diffusion mapping, Weber-contrast analysis</p>
+        </div>
+        <div class="skill-card">
+          <h3>Modelling &amp; Data Science</h3>
+          <p>COMSOL Multiphysics (FEA); Python (NumPy, pandas, SciPy, scikit-learn, statsmodels); SQL; MATLAB; statistics, machine learning, conformal prediction</p>
+        </div>
+        <div class="skill-card">
+          <h3>Image Analysis</h3>
+          <p>3D Slicer volumetric segmentation, ROI analysis, CT/MRI registration</p>
+        </div>
+        <div class="skill-card">
+          <h3>Materials Characterisation</h3>
+          <p>Solid-state and sol-gel synthesis, PVD/sputtering, piezoelectric sensors, XRD (Rietveld), FE-SEM, photoluminescence</p>
+        </div>
+        <div class="skill-card">
+          <h3>Scientific Communication</h3>
+          <p>Scientific illustration (BioRender, Canva); video (Adobe Premiere Pro, After Effects)</p>
+        </div>
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <p>English (fluent) · Malayalam (native)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFEREES -->
+    <section id="referees">
+      <h2>Referees</h2>
+      <div class="ref-grid">
+        <div class="ref-card">
+          <strong>Dr.-Ing. Andreas Ritter</strong>
+          Team Leader, Device Development &amp; Data Analysis, Healthcare IT for Radiology, Uniklinik RWTH Aachen, Germany<br />
+          <a href="mailto:aritter@ukaachen.de">aritter@ukaachen.de</a>
+        </div>
+        <div class="ref-card">
+          <strong>Dr. Marco Baragona</strong>
+          Philips Research, Eindhoven, the Netherlands<br />
+          <a href="mailto:marco.baragona@philips.com">marco.baragona@philips.com</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Dr. Athul Thomas · Hosted on GitHub Pages
+    </footer>
+  </main>
+
+</body>
+</html>
