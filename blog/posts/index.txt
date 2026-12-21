@@ -1,0 +1,10 @@
+my-research/apple-and-potato-as-plant-based-models.md
+my-research/looking-for-the-treated-zone-with-mri.md
+my-research/one-kilohertz.md
+science/
+career-guidance/
+politics/
+arts/
+hobbies/
+philosophy/
+my-dreams/

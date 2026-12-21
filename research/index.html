@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research life — Dr. Athul Thomas</title>
+  <meta name="description" content="The research path of Dr. Athul Thomas, from ferroelectric ceramics in Tamil Nadu to irreversible electroporation, quantitative MRI and impedance spectroscopy in Aachen and Eindhoven." />
+  <meta name="theme-color" content="#111236" />
+  <link rel="canonical" href="https://athulthomas.live/research/" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Research life — Dr. Athul Thomas" />
+  <meta property="og:description" content="From ferroelectric ceramics to biological tissue: a research path through Tamil Nadu, Bengaluru, Aachen and Eindhoven." />
+  <meta property="og:url" content="https://athulthomas.live/research/" />
+  <meta property="og:image" content="https://athulthomas.live/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face { font-family: "Archivo Variable"; font-style: normal; font-display: swap; font-weight: 400 700; font-stretch: 100% 125%;
+      src: url("../assets/fonts/archivo-latin-ext.woff2") format("woff2"); unicode-range: U+0141-0142; }
+    @font-face { font-family: "Archivo Variable"; font-style: normal; font-display: swap; font-weight: 400 700; font-stretch: 100% 125%;
+      src: url("../assets/fonts/archivo-latin.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Archivo Variable"; font-style: italic; font-display: swap; font-weight: 400 700;
+      src: url("../assets/fonts/archivo-latin-italic.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+
+    :root {
+      --indigo: #1A1B4B;
+      --indigo-deep: #111236;
+      --amber: #F4B942;
+      --amber-deep: #B97A00;
+      --paper: #F3F4FA;
+      --ink: #1B1C36;
+      --muted: #585A78;
+      --lilac: #BAB9F6;
+      --line: #DADCEC;
+      --link: #3235B5;
+      --font: "Archivo Variable", "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --focus: #3235B5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { font-family: var(--font); font-size: 1.0625rem; line-height: 1.6; color: var(--ink); background: #fff; font-variant-numeric: tabular-nums; overflow-x: hidden; }
+    svg, img { display: block; max-width: 100%; }
+    a { color: var(--link); text-underline-offset: 0.18em; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    .skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 100; background: var(--amber); color: var(--indigo); font-weight: 600; padding: 0.7rem 1.1rem; border-radius: 8px; text-decoration: none; }
+    .skip-link:focus { top: 0.75rem; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding-left: clamp(1.5rem, 4vw, 3rem); padding-right: clamp(1.5rem, 4vw, 3rem); }
+    .display { font-stretch: 120%; font-weight: 620; letter-spacing: -0.012em; line-height: 1.08; }
+
+    .nav { position: sticky; top: 0; z-index: 50; background: var(--indigo-deep); color: #fff; border-bottom: 1px solid rgba(186, 185, 246, 0.2); --focus: var(--amber); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 0.4rem 1.5rem; min-height: 64px; flex-wrap: wrap; }
+    .nav-brand { color: #fff; text-decoration: none; font-stretch: 118%; font-weight: 650; font-size: 1.15rem; letter-spacing: -0.01em; white-space: nowrap; }
+    .nav-brand small { font-stretch: 100%; font-weight: 400; font-size: 0.85rem; color: var(--lilac); margin-left: 0.5rem; }
+    .nav-menu { display: flex; align-items: center; gap: 1.35rem; padding: 0.4rem 0; }
+    .nav-menu a:not(.btn) { color: #DCDCF7; text-decoration: none; font-size: 0.97rem; font-weight: 500; padding: 0.35rem 0; border-bottom: 2px solid transparent; white-space: nowrap; }
+    .nav-menu a:not(.btn):hover, .nav-menu a[aria-current="page"] { color: #fff; border-bottom-color: var(--amber); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0.65rem 1.4rem; border-radius: 999px; border: 2px solid transparent; font-weight: 600; font-size: 1rem; line-height: 1.2; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background-color 0.18s, border-color 0.18s; }
+    .btn-amber { background: var(--amber); color: var(--indigo); }
+    .btn-amber:hover { background: #FFD071; }
+    .btn-indigo { background: var(--indigo); color: #fff; }
+    .btn-indigo:hover { background: #2B2D74; }
+    .btn-ghost { border-color: var(--indigo); color: var(--indigo); }
+    .btn-ghost:hover { background: rgba(26, 27, 75, 0.08); }
+    .btn-small { min-height: 38px; padding: 0.4rem 1rem; font-size: 0.95rem; }
+    @media (max-width: 620px) { .nav-brand small, .nav-menu .btn { display: none; } .nav-menu { gap: 1.1rem; } }
+
+    .intro { background: var(--indigo); color: #fff; --focus: var(--amber); }
+    .intro-inner { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; padding-top: clamp(3rem, 8vh, 5rem); }
+    .intro-kicker { font-weight: 500; font-size: 1.1rem; color: var(--amber); margin-bottom: 1rem; }
+    .intro h1 { font-size: clamp(2.3rem, 5vw, 3.9rem); margin-bottom: 1.3rem; text-wrap: balance; }
+    .intro-sub { font-size: 1.15rem; max-width: 52ch; color: #DCDCF7; }
+    .route { list-style: none; }
+    .route li { position: relative; padding: 0 0 1.1rem 2rem; }
+    .route li::before { content: ""; position: absolute; left: 0; top: 0.42em; width: 12px; height: 12px; border-radius: 50%; background: var(--amber); }
+    .route li::after { content: ""; position: absolute; left: 5px; top: calc(0.42em + 14px); bottom: -0.3em; width: 2px; background: rgba(186, 185, 246, 0.4); }
+    .route li:last-child { padding-bottom: 0; }
+    .route li:last-child::after { display: none; }
+    .route a { display: block; color: #fff; text-decoration: none; font-weight: 600; line-height: 1.3; }
+    .route a:hover { color: var(--amber); }
+    .route a b { color: var(--amber); font-weight: 600; margin-right: 0.55rem; }
+    .route span { display: block; color: var(--lilac); font-size: 0.93rem; }
+    .intro-line { width: 100%; height: auto; margin-top: clamp(1.5rem, 4vh, 2.5rem); padding-bottom: 2rem; overflow: visible; box-sizing: content-box; }
+    .intro-line path { fill: none; stroke: var(--lilac); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; stroke-dasharray: 1px; stroke-dashoffset: 1px; animation: introdraw 3s 0.3s cubic-bezier(0.5, 0, 0.2, 1) forwards; }
+    @keyframes introdraw { to { stroke-dashoffset: 0; } }
+
+    .story { position: relative; }
+    .thread { position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: rgba(27, 28, 54, 0.12); z-index: 1; }
+    .thread-fill { position: absolute; inset: 0; background: var(--indigo); transform-origin: top; transform: scaleY(var(--t, 0)); will-change: transform; }
+
+    .chapter { position: relative; padding: clamp(3rem, 7vh, 4.5rem) 0; --p: 0; scroll-margin-top: 64px; }
+    .chapter:nth-of-type(even) { background: var(--paper); }
+    .chapter::before { content: ""; position: absolute; left: 50%; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: #fff; border: 3px solid var(--indigo); transition: background-color 0.5s; z-index: 2; }
+    .chapter.in::before { background: var(--amber); }
+    .ch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(4rem, 9vw, 8rem); align-items: center; }
+    .chapter:nth-of-type(even) .ch-text { order: 2; }
+    .ch-when { font-weight: 650; color: var(--indigo); font-size: 1.02rem; margin-bottom: 0.9rem; }
+    .ch-when span { display: block; font-weight: 400; color: var(--muted); font-size: 0.97rem; }
+    .chapter h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); margin-bottom: 1.1rem; text-wrap: balance; }
+    .ch-text p { max-width: 52ch; }
+    .ch-text p + p { margin-top: 0.9rem; }
+    .ch-text .ch-ref { font-size: 0.95rem; }
+    .ch-text .ch-tools { margin-top: 1.2rem; padding-top: 0.9rem; border-top: 1px solid var(--line); font-size: 0.95rem; color: var(--muted); }
+    .ch-tools strong { color: var(--ink); font-weight: 600; margin-right: 0.45rem; }
+
+    .ch-art { position: relative; padding: 96px 0 130px; }
+    .vis { background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 26px 22px 18px; }
+    .chapter:nth-of-type(even) .vis { background: #fff; }
+    .vis svg { width: 100%; height: auto; overflow: hidden; }
+    .vis figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0.6rem; line-height: 1.45; }
+    .plot .axis { fill: none; stroke: rgba(27, 28, 54, 0.3); stroke-width: 1.25; }
+    .plot .draw { fill: none; stroke: var(--indigo); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1px; stroke-dashoffset: calc((1 - var(--p)) * 1px); }
+    .plot .draw.thin { stroke-width: 1.3; stroke: rgba(26, 27, 75, 0.5); }
+    .plot .hot { stroke: var(--amber-deep); }
+    .plot .fade { opacity: var(--p); }
+    .plot .zone { fill: rgba(244, 185, 66, 0.3); stroke: var(--amber-deep); stroke-width: 1.3; stroke-dasharray: 5 5; opacity: var(--p); transform-box: fill-box; transform-origin: center; transform: scale(calc(0.5 + 0.5 * var(--p))); }
+    .plot .band { fill: rgba(244, 185, 66, 0.32); opacity: var(--p); }
+    .plot .dot { fill: var(--indigo); opacity: var(--p); }
+    .plot .mark { fill: none; stroke: var(--amber-deep); stroke-width: 1.3; stroke-dasharray: 4 4; opacity: var(--p); }
+    .plot text { font-family: var(--font); font-size: 12.5px; fill: var(--muted); }
+    .plot text.strong { fill: var(--ink); font-weight: 600; }
+    .plot text.hot-text { fill: var(--amber-deep); font-weight: 600; }
+
+    .snip { position: absolute; width: 190px; aspect-ratio: 4 / 3; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0.8rem; font-size: 0.82rem; line-height: 1.35; color: var(--muted); background: rgba(255, 255, 255, 0.9); border: 1.5px dashed rgba(27, 28, 54, 0.3); opacity: 0; transition: opacity 0.7s ease, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); will-change: transform; }
+    .snip-a { top: 0; right: -4%; transform: translateX(70px) rotate(3deg); }
+    .snip-b { bottom: 0; left: -4%; transform: translateX(-70px) rotate(-2.5deg); transition-delay: 0.12s; }
+    .chapter.in .snip { opacity: 1; }
+    .chapter.in .snip-a { transform: translateX(0) rotate(3deg); }
+    .chapter.in .snip-b { transform: translateX(0) rotate(-2.5deg); }
+    .snip.has-photo { padding: 0; border: 6px solid #fff; background: #fff; box-shadow: 0 10px 26px rgba(27, 28, 54, 0.16); }
+    .snip img { width: 100%; height: 100%; object-fit: cover; }
+
+    .aside-band { position: relative; z-index: 3; padding: 0.5rem 0 3rem; }
+    .aside { max-width: 760px; margin: 0 auto; background: var(--indigo); color: #fff; border-radius: 20px; padding: 2rem 2.2rem; --focus: var(--amber); }
+    .aside h2 { font-size: 1.35rem; margin-bottom: 1rem; }
+    .aside ul { list-style: none; }
+    .aside li { display: grid; grid-template-columns: 96px 1fr; gap: 1rem; padding: 0.7rem 0; border-top: 1px solid rgba(186, 185, 246, 0.25); color: #E4E4FA; }
+    .aside li span { color: var(--amber); font-weight: 600; }
+
+    .outro { position: relative; z-index: 3; background: var(--amber); color: var(--indigo); padding: clamp(3.5rem, 8vw, 6rem) 0; --focus: var(--indigo); }
+    .outro h2 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); max-width: 24ch; margin-bottom: 1rem; text-wrap: balance; }
+    .outro p { max-width: 58ch; font-size: 1.14rem; margin-bottom: 1.8rem; color: #2B2A3F; }
+    .outro-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+    .footer { background: var(--indigo-deep); color: #A9A9D6; padding: 1.6rem 0; font-size: 0.9rem; --focus: var(--amber); }
+    .footer a { color: #CFCFF2; }
+
+    @media (max-width: 899px) {
+      .intro-inner { grid-template-columns: 1fr; }
+      .thread { left: calc(1.5rem + 9px); }
+      .chapter { padding: 3rem 0; }
+      .chapter::before { left: calc(1.5rem + 9px); top: 3.35rem; }
+      .ch-grid { grid-template-columns: 1fr; gap: 1.8rem; padding-left: calc(1.5rem + 38px); }
+      .chapter:nth-of-type(even) .ch-text { order: 0; }
+      .ch-art { padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+      .vis { grid-column: 1 / -1; order: -1; padding: 18px 14px 14px; }
+      .snip { position: static; width: auto; }
+      .snip-a, .chapter.in .snip-a { transform: rotate(1.5deg); }
+      .snip-b, .chapter.in .snip-b { transform: rotate(-1.5deg); }
+      .aside { padding: 1.5rem; }
+      .aside li { grid-template-columns: 1fr; gap: 0.1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .intro-line path { animation: none; stroke-dashoffset: 0; }
+      .snip { transition: none; }
+    }
+    @media print {
+      .nav, .snip, .intro-line, .thread, .outro-actions { display: none !important; }
+      .intro, .outro, .aside { background: none !important; color: #000 !important; }
+      .chapter { break-inside: avoid; --p: 1 !important; }
+    }
+    sub { font-size: 0.72em; line-height: 0; position: relative; vertical-align: baseline; bottom: -0.28em; }
+
+    @media (min-width: 900px) { .snip { width: 215px; } .ch-art { padding: 104px 0 158px; } }
+    .snip .zoom, .media .zoom { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+    .ch-media { grid-column: 1 / -1; order: 2; position: relative; z-index: 4; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.1rem; margin-top: 0.4rem; }
+    .media { background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .media img, .media video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #fff; }
+    .media-clip video { object-fit: contain; }
+    .media figcaption { padding: 0.7rem 0.9rem 0.8rem; font-size: 0.86rem; line-height: 1.4; color: var(--muted); }
+    .aside-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.2rem; }
+    .aside-photos .media { border-color: rgba(186, 185, 246, 0.3); }
+    .zoom:focus-visible { outline: 3px solid var(--amber-deep); outline-offset: 2px; }
+    .lightbox { border: 0; padding: 0; background: transparent; max-width: min(94vw, 1200px); max-height: 94vh; margin: auto; }
+    .lightbox::backdrop { background: rgba(17, 18, 54, 0.86); }
+    .lightbox figure { background: #fff; border-radius: 14px; overflow: hidden; }
+    .lightbox img { display: block; max-width: 100%; max-height: calc(94vh - 5.5rem); width: auto; height: auto; margin: 0 auto; }
+    .lightbox figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.7rem 1rem; font-size: 0.95rem; color: var(--ink); }
+    .lightbox button { font: inherit; font-weight: 600; color: #fff; background: var(--indigo); border: 0; border-radius: 999px; padding: 0.4rem 1rem; cursor: pointer; }
+    @media (max-width: 899px) {
+      .aside-photos { grid-template-columns: 1fr; }
+    }
+    @media print { .ch-media video, .lightbox { display: none !important; } }
+
+    .plot .bar { fill: none; stroke: var(--indigo); stroke-width: 22; stroke-dasharray: 1px; stroke-dashoffset: calc((1 - var(--p)) * 1px); }
+    .plot .bar.hot { stroke: var(--amber-deep); }
+    .media-slide img { aspect-ratio: 16 / 9; object-fit: contain; }
+    .vis-photo .zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+    .vis-photo img { display: block; width: 100%; height: auto; border-radius: 10px; }
+    .aside-wide { max-width: 1080px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 2.2rem; align-items: start; }
+    .aside-wide h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); margin-bottom: 1rem; text-wrap: balance; }
+    .aside-wide p { color: #E4E4FA; margin-bottom: 0.9rem; max-width: 62ch; }
+    .aside-wide .aside-when { color: var(--amber); font-weight: 600; margin-bottom: 0.5rem; }
+    .aside-wide .media { border-color: rgba(186, 185, 246, 0.3); }
+    .aside-wide .media img { aspect-ratio: 5 / 4; }
+    @media (max-width: 899px) { .aside-wide { grid-template-columns: 1fr; } }
+
+    .aside-figs { display: grid; gap: 1rem; }
+    @media (min-width: 900px) { .aside-wide { grid-template-columns: 1.4fr 0.6fr; } .aside-wide p { max-width: 70ch; } }
+    @media (min-width: 560px) and (max-width: 899px) { .aside-figs { grid-template-columns: 1fr 1fr; } }
+
+    @media (min-width: 900px) { .ch-media { grid-template-columns: repeat(3, minmax(0, 1fr)); } .aside-photos-3 { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 560px) and (max-width: 899px) { .aside-photos-3 { grid-template-columns: repeat(2, 1fr); } }
+    .vis-cert .zoom { max-width: 330px; margin: 0 auto; }
+    .vis-cert img { border: 1px solid var(--line); border-radius: 6px; background: #fff; }
+
+    .mid-photo { position: relative; z-index: 3; padding: 0.5rem 0 3rem; }
+    .mid-photo .media { width: min(100%, 480px); margin: 0 auto; }
+    .mid-photo .media img { aspect-ratio: 4 / 3; }
+    .media-gif img { aspect-ratio: 16 / 9; object-fit: contain; }
+    @media (min-width: 900px) {
+      .aside-wide { grid-template-columns: 1.2fr 0.8fr; align-items: center; } .aside-wide p { max-width: 62ch; }
+      .ch-media-1 { grid-template-columns: minmax(0, 540px); justify-content: center; }
+      .ch-media-2 { grid-template-columns: 1fr 1fr; gap: clamp(4rem, 9vw, 8rem); }
+    }
+    @media (max-width: 899px) { .mid-photo .wrap { padding-left: calc(1.5rem + 38px); } .mid-photo .media { margin: 0; width: auto; } }
+
+    .plot .mute { fill: rgba(27, 28, 54, 0.06); }
+    .plot text.small { font-size: 10.5px; }
+
+    .plot .water { fill: rgba(186, 185, 246, 0.2); }
+    .plot .pin { fill: var(--amber); stroke: var(--amber-deep); stroke-width: 1; }
+    .plot .spud { fill: #EBCB7A; stroke: var(--amber-deep); stroke-width: 1.4; }
+    .plot .unit { fill: #fff; stroke: var(--indigo); stroke-width: 1.6; }
+    .plot .screen { fill: var(--indigo-deep); }
+    .plot .screen-rim { fill: none; stroke: rgba(186, 185, 246, 0.45); stroke-width: 1; stroke-dasharray: 3 3; }
+
+    @media (min-width: 900px) {
+      .intro h1 { font-size: clamp(2.1rem, min(5vw, 9.5vh), 3.9rem); margin-bottom: clamp(0.8rem, 2.6vh, 1.3rem); }
+      .intro-inner { padding-top: clamp(2rem, 7vh, 5rem); }
+      .intro-line { margin-top: clamp(0.8rem, 3vh, 2.5rem); padding-bottom: clamp(1rem, 3vh, 2rem); }
+    }
+
+    .nav-menu { gap: 0.5rem; }
+    .nav-menu a:not(.btn) { color: #fff; font-size: 1rem; font-weight: 600; line-height: 1.2; padding: 0.46rem 0.95rem; border: 1.5px solid rgba(186, 185, 246, 0.42); border-radius: 999px; transition: border-color 0.18s, background-color 0.18s, color 0.18s; }
+    .nav-menu a:not(.btn):hover { border-color: var(--amber); color: #fff; }
+    .nav-menu a.is-here, .nav-menu a.is-here:hover { background: var(--amber); border-color: var(--amber); color: #111236; }
+    @media (max-width: 1180px) { .nav-menu { gap: 0.5rem; } .nav-menu a:not(.btn) { font-size: 1rem; padding: 0.46rem 0.95rem; } }
+    @media (max-width: 400px) { .nav-menu { gap: 0.4rem; } .nav-menu a:not(.btn) { font-size: 0.95rem; padding: 0.42rem 0.75rem; } }
+
+    .next { position: relative; z-index: 3; background: var(--indigo); color: #fff; --focus: var(--amber); border-bottom: 1px solid rgba(186, 185, 246, 0.2); }
+    .next-link { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 2rem; padding: clamp(2.2rem, 5vw, 3.6rem) 0; color: #fff; text-decoration: none; }
+    .next-label { grid-column: 1; font-size: 0.97rem; font-weight: 600; color: var(--amber); margin-bottom: 0.35rem; }
+    .next-title { grid-column: 1; font-size: clamp(1.9rem, 4.2vw, 3rem); }
+    .next-sub { grid-column: 1; margin-top: 0.5rem; color: #CFCFF2; font-size: 1.05rem; }
+    .next-arrow { grid-column: 2; grid-row: 1 / span 3; width: clamp(3rem, 6vw, 4.2rem); height: clamp(3rem, 6vw, 4.2rem); border-radius: 50%; border: 2px solid rgba(186, 185, 246, 0.55); display: grid; place-items: center; transition: transform 0.25s, background-color 0.2s, border-color 0.2s, color 0.2s; }
+    .next-arrow svg { width: 42%; height: 42%; }
+    .next-link:hover .next-arrow, .next-link:focus-visible .next-arrow { background: var(--amber); border-color: var(--amber); color: #111236; transform: translateX(6px); }
+    .next-link:hover .next-title { text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: 0.16em; }
+    @media (prefers-reduced-motion: reduce) { .next-arrow { transition: none; } .next-link:hover .next-arrow { transform: none; } }
+    @media print { .next { display: none !important; } }
+
+    html, body { overflow-x: clip; }
+    @supports not (overflow-x: clip) { body { overflow-x: hidden; } }
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="nav" aria-label="Main">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="../index.html">Dr. rer. medic. Athul Thomas</a>
+      <div class="nav-menu">
+        <a href="../index.html">Profile</a>
+        <a href="index.html" class="is-here" aria-current="page">Research life</a>
+        <a href="../blog/index.html">Blog</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <header class="intro">
+      <div class="wrap intro-inner">
+        <div>
+          <p class="intro-kicker">Research life of Dr. Athul Thomas</p>
+          <h1 class="display">From ceramics to biological tissue</h1>
+          <p class="intro-sub">My research path: a physics degree in Tamil Nadu, two laboratories in Bengaluru, and a doctorate in Aachen on irreversible electroporation in plant-based tissue models.</p>
+        </div>
+        <ol class="route" aria-label="Stops on the path">
+          <li><a href="#ch1"><b>2012</b>Ceramics</a><span>Central University of Tamil Nadu</span></li>
+          <li><a href="#ch2"><b>2018</b>Sensors for aircraft</a><span>CSIR – National Aerospace Laboratories, Bengaluru</span></li>
+          <li><a href="#ch3"><b>2019</b>Thin films</a><span>JNCASR, Bengaluru</span></li>
+          <li><a href="#ch4"><b>2020</b>Electroporation, MRI and impedance</a><span>Uniklinik RWTH Aachen and Philips Research, Eindhoven</span></li>
+          <li><a href="#ch7"><b>2026</b>Doctorate</a><span>RWTH Aachen University</span></li>
+        </ol>
+      </div>
+      <div class="wrap"><svg class="intro-line" viewBox="0 0 1200 110" aria-hidden="true"><path id="introPath" pathLength="1" /></svg></div>
+    </header>
+
+    <div class="story" id="story">
+      <div class="thread" aria-hidden="true"><div class="thread-fill"></div></div>
+
+      <section class="chapter" id="ch1" data-vis="loop">
+        <div class="wrap ch-grid">
+        <div class="ch-text">
+          <p class="ch-when">2012 – 2017 <span>Central University of Tamil Nadu, India</span></p>
+          <h2 class="display">It started with ceramics</h2>
+          <p>In a five-year integrated M.Sc. in physics, my thesis was <em>Effect of compositional variations on structural and ferroelectric properties of x[Ba(Zr<sub>0.2</sub>Ti<sub>0.8</sub>)O<sub>3</sub>]–(1−x)[(Ba<sub>0.7</sub>Ca<sub>0.3</sub>)TiO<sub>3</sub>] (x = 0.4, 0.5, 0.6) ceramics</em>, supervised by Dr. K. Chandra Sekhar.</p>
+          <p>The thesis was about lead-free ferroelectric ceramics as an alternative to lead-based ones. I prepared three compositions by solid-state reaction, pressed them into pellets and sintered them twice. I then studied their crystal structure with X-ray diffraction and Rietveld analysis, and their ferroelectric behaviour with polarisation–electric-field hysteresis loops.</p>
+          <p>I am a co-author of a 2019 paper on these ceramics, which describes them as relaxor ferroelectrics and optimises the 0.6BZT–0.4BCT composition for energy-storage capacitors.</p>
+          <p class="ch-ref"><a href="https://doi.org/10.1016/j.ceramint.2018.11.250" target="_blank" rel="noopener noreferrer">Ceramics International, 2019<span class="sr-only"> (opens in a new tab)</span></a></p>
+          <p class="ch-tools"><strong>Methods</strong>Solid-state reaction, double sintering, X-ray diffraction, Rietveld analysis (MAUD), P–E loop tracer</p>
+        </div>
+        <div class="ch-art">
+          <figure class="snip snip-a has-photo"><button type="button" class="zoom" data-full="images/ceramic-pellets.jpg" data-cap="Sintered BZT–BCT pellets."><img src="images/ceramic-pellets-s.jpg" alt="Sintered ceramic pellets in two glass dishes" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+          <figure class="vis"><svg class="plot" viewBox="0 0 400 260" role="img" aria-label="Schematic of a ferroelectric hysteresis loop"></svg>
+            <figcaption>Schematic: a ferroelectric hysteresis loop, polarisation against electric field.</figcaption></figure>
+          <figure class="snip snip-b has-photo"><button type="button" class="zoom" data-full="images/ceramic-powder.jpg" data-cap="Mortar, pestle and crucible used for the ceramic powders."><img src="images/ceramic-powder-s.jpg" alt="A mortar and pestle with white powder beside a crucible" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+        </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="ch2" data-vis="wave">
+        <div class="wrap ch-grid">
+        <div class="ch-text">
+          <p class="ch-when">2018 <span>CSIR – National Aerospace Laboratories, Bengaluru, India</span></p>
+          <h2 class="display">Sensors for aircraft structures</h2>
+          <p>As a project assistant I worked on the preparation of piezoceramic thin films and coatings for structural-health-monitoring devices for aircraft.</p>
+          <p>My part was sensor manufacturing. I optimised a piezo paint for spray coating by ball milling, fabricated sensors, and characterised them with an acoustic-emission system and a mixed-domain oscilloscope.</p>
+          <p>This was a confidential project for defence and aircraft applications, so no photographs or measured values are shown here.</p>
+          <p class="ch-tools"><strong>Methods</strong>Piezo paint preparation by ball milling, spray coating, sensor fabrication, acoustic-emission testing, mixed-domain oscilloscope</p>
+        </div>
+        <div class="ch-art">
+          <figure class="vis"><svg class="plot" viewBox="0 0 400 260" role="img" aria-label="Schematic of a wave travelling through a structure to a piezoelectric sensor"></svg>
+            <figcaption>Schematic only: a wave travelling through a structure to a piezoelectric sensor.</figcaption></figure>
+        </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="ch3" data-vis="decay">
+        <div class="wrap ch-grid">
+        <div class="ch-text">
+          <p class="ch-when">2019 <span>JNCASR Bengaluru with Quantum Design India</span></p>
+          <h2 class="display">Cold measurements and fast light</h2>
+          <p>As a technical assistant I characterised functional thin films.</p>
+          <p>The electrical measurements were cryogenic magneto-transport: Hall effect and resistivity at low temperature.</p>
+          <p>The optical measurements were time-resolved photoluminescence and fluorescence quantum yield.</p>
+          <p class="ch-tools"><strong>Methods</strong>Low-temperature Hall effect and resistivity, time-resolved photoluminescence, fluorescence quantum yield</p>
+        </div>
+        <div class="ch-art">
+          <figure class="vis"><svg class="plot" viewBox="0 0 400 260" role="img" aria-label="Schematic of light emission fading after a laser pulse"></svg>
+            <figcaption>Schematic: light emission fading after a laser pulse.</figcaption></figure>
+        </div>
+        </div>
+      </section>
+
+      <div class="aside-band" id="phd"><div class="wrap"><div class="aside aside-wide">
+        <div>
+          <p class="aside-when">2020 – 2024 · Uniklinik RWTH Aachen, Germany</p>
+          <h2 class="display">The doctorate journey</h2>
+          <p>In January 2020 I joined the Department of Diagnostic and Interventional Radiology at Uniklinik RWTH Aachen as an early-stage researcher in <em>ElectroPros</em>, a Marie Skłodowska-Curie Innovative Training Network funded by the European Union’s Horizon 2020 programme (grant agreement No. 813192), with Philips Research as partner. The project ended in December 2022. My contract was then extended, and I worked in the department as a research associate until July 2024.</p>
+          <p>Irreversible electroporation is a minimally invasive cancer therapy: needle electrodes deliver pulsed electric fields that permeabilise cell membranes and induce cell death. Its outcomes are difficult to predict, because they depend on anatomy, tissue heterogeneity and the pulse parameters.</p>
+          <p>My thesis used plant-based models as surrogates for biological tissue. It assessed three experimental methods for measuring the difference between treated and untreated tissue: visual evaluation, magnetic resonance imaging and electrochemical impedance spectroscopy. They are the three projects below.</p>
+        </div>
+        <div class="aside-figs">
+          <figure class="media"><button type="button" class="zoom" data-full="images/msca-certificate.jpg" data-cap="Certificate of award of the Marie Skłodowska-Curie fellowship, issued by the European Research Executive Agency in 2026. Web copy; the signature is not shown."><img src="images/msca-certificate-s.jpg" alt="Certificate of Award from the European Commission: Athul Thomas was awarded in 2020 a Marie Skłodowska-Curie Fellowship as part of the EU-funded project ElectroPros" width="560" height="420" loading="lazy" decoding="async" /></button><figcaption>Certificate of award of the Marie Skłodowska-Curie fellowship.</figcaption></figure>
+        </div>
+      </div></div></div>
+
+      <div class="mid-photo"><div class="wrap">
+        <figure class="media"><button type="button" class="zoom" data-full="images/team.jpg" data-cap="The ElectroPros team."><img src="images/team-s.jpg" alt="Eight members of the ElectroPros team seated around a wooden table" width="560" height="420" loading="lazy" decoding="async" /></button><figcaption>The ElectroPros team.</figcaption></figure>
+      </div></div>
+
+      <section class="chapter" id="ch4" data-vis="field">
+        <div class="wrap ch-grid">
+        <div class="ch-text">
+          <p class="ch-when">Project 1 · Visual evaluation <span>Preliminary study, published 2023</span></p>
+          <h2 class="display">What treated tissue looks like</h2>
+          <p>The first step was to find plant tissues in which the treated zone can be seen. We investigated the visible tissue changes caused by pulsed electric fields in ten plant-based models, using the standard irreversible-electroporation protocol: 70 pulses of 1000 V and 100 µs at intervals of 100 ms, with a 1 cm electrode gap.</p>
+          <p>Apple and potato were the two most promising models and went on to the MRI study.</p>
+          <p>The work was published together with a comparison to in-vivo animal data. Kim Lindelauf and I share first authorship.</p>
+          <p class="ch-ref"><a href="https://doi.org/10.1177/00368504231156294" target="_blank" rel="noopener noreferrer">Science Progress, 2023<span class="sr-only"> (opens in a new tab)</span></a></p>
+          <p class="ch-tools"><strong>Methods</strong>Two-needle electrodes, standard pulse protocol, visual evaluation of the electroporated area over 24 hours</p>
+        </div>
+        <div class="ch-art">
+          <figure class="snip snip-a has-photo"><button type="button" class="zoom" data-full="images/potato-electrodes.jpg" data-cap="A representational image of a potato on the two-needle electrode block, with the pulse generator behind it."><img src="images/potato-electrodes-s.jpg" alt="A potato resting on two needle electrodes, with the pulse generator behind it" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+          <figure class="vis"><svg class="plot" viewBox="0 0 400 260" role="img" aria-label="Schematic of the electric field between two needle electrodes and the electroporated zone"></svg>
+            <figcaption>Schematic: the field between two needle electrodes. The shaded zone is where tissue is electroporated.</figcaption></figure>
+          <figure class="snip snip-b has-photo"><button type="button" class="zoom" data-full="images/potato-lesion.jpg" data-cap="A representational image of the electroporated zone in a halved potato."><img src="images/potato-lesion-s.jpg" alt="A potato cut in half, with a dark oval zone at its centre" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+        </div>
+        <div class="ch-media ch-media-1">
+          <figure class="media media-gif"><picture><source media="(prefers-reduced-motion: reduce)" srcset="media/plant-model-still.jpg" /><img src="media/plant-model.gif" alt="Animated graph: the visible lesion area in apple and potato grows over 24 hours after the pulses, beside photographs of the samples" width="800" height="450" loading="lazy" decoding="async" /></picture><figcaption>Animation for the paper: the visible lesion area in apple and potato in the hours after the pulses.</figcaption></figure>
+        </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="ch5" data-vis="t1">
+        <div class="wrap ch-grid">
+        <div class="ch-text">
+          <p class="ch-when">Project 2 · Magnetic resonance imaging <span>First study of the dissertation, published 2023</span></p>
+          <h2 class="display">Seeing the treated zone</h2>
+          <p>The first study of the dissertation assessed MRI as a tomographic imaging method in apple and potato. A multiparametric protocol at 1.5 T, with typical clinical sequences and sequences for quantitative parameter mapping, was used to optimise the contrast between electroporated and non-electroporated tissue.</p>
+          <p>Potato was the most suitable plant-based model for MRI. T1 relaxation time was the most sensitive quantitative marker: it was 29% lower in the electroporated zone than in the surrounding tissue. The fluid-attenuated inversion recovery (FLAIR) sequence was therefore the best for showing the zone. T2 relaxation time was 12% lower and the apparent diffusion coefficient 11% higher.</p>
+          <p>I presented this study as a talk at the 4th World Congress on Electroporation in Copenhagen in October 2022.</p>
+          <p class="ch-ref"><a href="https://doi.org/10.1016/j.bioelechem.2023.108463" target="_blank" rel="noopener noreferrer">Bioelectrochemistry, 2023<span class="sr-only"> (opens in a new tab)</span></a></p>
+          <p class="ch-tools"><strong>Methods</strong>Clinical MRI sequences at 1.5 T, Weber contrast, T1, T2 and ADC mapping</p>
+        </div>
+        <div class="ch-art">
+          <figure class="snip snip-a has-photo"><button type="button" class="zoom" data-full="images/mri-scanner.jpg" data-cap="Placing the sample box in the 1.5 T scanner, June 2022."><img src="images/mri-scanner-s.jpg" alt="Athul Thomas placing a box of samples on the table of an MRI scanner" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+          <figure class="vis"><svg class="plot" viewBox="0 0 400 260" role="img" aria-label="Bar chart: T1 relaxation time 29% lower, T2 relaxation time 12% lower, apparent diffusion coefficient 11% higher"></svg>
+            <figcaption>Reported result: change in the electroporated zone of potato compared with the surrounding tissue.</figcaption></figure>
+          <figure class="snip snip-b has-photo"><button type="button" class="zoom" data-full="images/mri-console.jpg" data-cap="At the scanner console with colleagues, June 2022."><img src="images/mri-console-s.jpg" alt="Three people at an MRI console looking at images on a monitor, with the scanner behind a window" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+        </div>
+        <div class="ch-media ch-media-1">
+          <figure class="media media-slide"><button type="button" class="zoom" data-full="images/slide-mri-parameters.jpg" data-cap="From my defence slides: the three quantitative maps."><img src="images/slide-mri-parameters-s.jpg" alt="Defence slide: T1, T2 and ADC maps with their changes" width="640" height="360" loading="lazy" decoding="async" /></button><figcaption>From my defence slides: the three quantitative maps.</figcaption></figure>
+        </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="ch6" data-vis="relc">
+        <div class="wrap ch-grid">
+        <div class="ch-text">
+          <p class="ch-when">Project 3 · Electrochemical impedance spectroscopy <span>Second study of the dissertation, published 2025</span></p>
+          <h2 class="display">Measuring what the pulses change</h2>
+          <p>The second study characterised the electrical response of potato tissue to different pulse parameters. I built a four-point open-ended coaxial probe and derived electrical conductivity from impedance measurements between 1 Hz and 5 MHz, while varying pulse voltage, pulse number, pulse width and pulse interval.</p>
+          <p>The relative change in conductivity between treated and untreated tissue was largest at 1000 Hz. For a 1 cm electrode gap, a significant increase in conductivity needed a pulse voltage of at least 200 V, at least 10 pulses, a pulse width of at least 10 µs and a pulse interval of 50 ms. The largest effects were at 700 V, 70 pulses, 70 µs and intervals of 250 ms and 500 ms.</p>
+          <p class="ch-ref"><a href="https://doi.org/10.3390/app15147922" target="_blank" rel="noopener noreferrer">Applied Sciences, 2025<span class="sr-only"> (opens in a new tab)</span></a></p>
+          <p class="ch-tools"><strong>Methods</strong>Four-point open-ended coaxial probe, electrochemical impedance spectroscopy from 1 Hz to 5 MHz</p>
+        </div>
+        <div class="ch-art">
+          <figure class="snip snip-a has-photo"><button type="button" class="zoom" data-full="images/probe.jpg" data-cap="The four-point open-ended coaxial probe."><img src="images/probe-s.jpg" alt="Four copper pins from coaxial cables held in a clear plastic block" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+          <figure class="vis"><svg class="plot" viewBox="0 0 400 260" role="img" aria-label="Line graph of relative conductivity change against frequency from 10 Hz to 5 MHz after pulsed electric field treatment, with curves for pulse voltages of 100 V to 800 V and 1000 V. Each curve is level up to about 100 Hz, is highest near 1 kHz and falls towards zero above 100 kHz. The 1000 V curve is the highest, about 1650 per cent near 1 kHz; the 100 V curve stays near zero."></svg>
+            <figcaption>Relative conductivity change against frequency after pulsed electric field (PEF) treatment.</figcaption></figure>
+          <figure class="snip snip-b has-photo"><button type="button" class="zoom" data-full="images/eis-system.jpg" data-cap="The custom-made EIS measurement system: four open-ended coaxial cables (RG-58/U) between the impedance analyser and the four-point probe. Cut from my defence slide on the set-up."><img src="images/eis-system-s.jpg" alt="Drawing of the EIS measurement system: an impedance analyser, four coaxial cables, the four-pin probe above a halved potato, and the pin dimensions" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+        </div>
+        <div class="ch-media ch-media-2">
+          <figure class="media media-slide"><button type="button" class="zoom" data-full="images/slide-eis-frequency.jpg" data-cap="From my defence slides: conductivity against frequency."><img src="images/slide-eis-frequency-s.jpg" alt="Defence slide: conductivity and relative conductivity change against frequency, with 1000 Hz marked" width="640" height="360" loading="lazy" decoding="async" /></button><figcaption>From my defence slides: conductivity against frequency.</figcaption></figure>
+          <figure class="media media-slide"><button type="button" class="zoom" data-full="images/slide-eis-thresholds.jpg" data-cap="From my defence slides: thresholds for each pulse parameter."><img src="images/slide-eis-thresholds-s.jpg" alt="Defence slide: conductivity at 1 kHz for each pulse parameter, with thresholds" width="640" height="360" loading="lazy" decoding="async" /></button><figcaption>From my defence slides: thresholds for each pulse parameter.</figcaption></figure>
+        </div>
+        </div>
+      </section>
+
+      <section class="chapter" id="eit" data-vis="eit">
+        <div class="wrap ch-grid">
+        <div class="ch-text">
+          <p class="ch-when">Separate project · Electrical impedance tomography <span>Unpublished; method under optimisation</span></p>
+          <h2 class="display">Can tomography show the electroporated zone?</h2>
+          <p>In a separate project, I tested whether electrical impedance tomography can show the electroporated zone inside a potato. For this, I built a phantom tank with a ring of electrodes.</p>
+          <p>I varied the electrode material, the conductivity of the solution, the pulse parameters and the regularisation parameters of the image reconstruction.</p>
+          <p>So far, the electroporated zone has not been distinguishable in the reconstructed images. The method needs further optimisation, and I am still analysing the data.</p>
+          <p class="ch-tools"><strong>Methods</strong>Phantom tank with a ring of electrodes, electrical impedance tomography</p>
+        </div>
+        <div class="ch-art">
+          <figure class="snip snip-a has-photo"><button type="button" class="zoom" data-full="images/eit-snapshot.jpg" data-cap="Electrical impedance tomography of a potato in the tank, July 2023."><img src="images/eit-snapshot-s.jpg" alt="A laptop showing an impedance image with a bright spot at its centre, beside a clear tank that holds a potato and is ringed with electrodes" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+          <figure class="vis"><svg class="plot" viewBox="0 0 400 260" role="img" aria-label="Schematic of electrical impedance tomography: an instrument connected by cables to a ring of electrodes around a round tank, a potato in the solution, and a reconstructed image with a bright spot where the potato is"></svg>
+            <figcaption>Schematic: a ring of electrodes around the tank, a potato in the solution, and the image reconstructed from the measurements.</figcaption></figure>
+          <figure class="snip snip-b has-photo"><button type="button" class="zoom" data-full="images/eit-tank.jpg" data-cap="The tomography tank with its ring of electrodes."><img src="images/eit-tank-s.jpg" alt="A potato in a clear cylindrical tank ringed with electrodes" width="560" height="420" loading="lazy" decoding="async" /></button></figure>
+        </div>
+        </div>
+      </section>
+
+      <div class="aside-band"><div class="wrap"><div class="aside">
+        <h2 class="display">Along the way</h2>
+        <ul>
+          <li><span>10/2022</span> Talk and poster at the 4th World Congress on Electroporation, Copenhagen.</li>
+          <li><span>02/2023</span> Organised and spoke at the Online Winter School on Electroporation (ElectroPros 2023) for early-career researchers.</li>
+          <li><span>05/2024</span> Co-author of an ISMRM 2024 abstract on the electrical properties of potato as a plant-based electroporation model.</li>
+        </ul>
+        <div class="aside-photos aside-photos-3">
+          <figure class="media"><button type="button" class="zoom" data-full="images/wce-talk.jpg" data-cap="Presenting the MRI study in Copenhagen, October 2022."><img src="images/wce-talk-s.jpg" alt="Athul Thomas pointing at MRI images on a projection screen during a talk" width="560" height="420" loading="lazy" decoding="async" /></button><figcaption>Presenting the MRI study in Copenhagen, October 2022.</figcaption></figure>
+          <figure class="media"><button type="button" class="zoom" data-full="images/wce-poster.jpg" data-cap="With the plant-model poster at the 4th World Congress on Electroporation, Copenhagen, October 2022."><img src="images/wce-poster-s.jpg" alt="Athul Thomas beside the plant-model poster" width="560" height="420" loading="lazy" decoding="async" /></button><figcaption>With the plant-model poster at the 4th World Congress on Electroporation, Copenhagen, October 2022.</figcaption></figure>
+          <figure class="media"><button type="button" class="zoom" data-full="images/wce-group.jpg" data-cap="With colleagues at the congress."><img src="images/wce-group-s.jpg" alt="Five people standing in front of the congress banner" width="560" height="420" loading="lazy" decoding="async" /></button><figcaption>With colleagues at the congress.</figcaption></figure>
+        </div>
+      </div></div></div>
+
+      <section class="chapter" id="ch7" data-vis="none">
+        <div class="wrap ch-grid">
+        <div class="ch-text">
+          <p class="ch-when">2024 – 2026 <span>RWTH Aachen University, working remotely from India since 01/2026</span></p>
+          <h2 class="display">The doctorate, completed</h2>
+          <p>I completed the data analysis and the dissertation, <em>Plant-Based Models for the Optimization of Irreversible Electroporation Treatments</em>. It is a cumulative dissertation built on the MRI and impedance papers.</p>
+          <p>The oral examination was on 12 August 2026. RWTH Aachen University conferred the degree of Dr. rer. medic. (Doctor of Theoretical Medicine) on 23 September 2026, <em>magna cum laude</em>.</p>
+        </div>
+        <div class="ch-art">
+          <figure class="vis vis-photo vis-cert"><button type="button" class="zoom" data-full="images/doctoral-certificate.jpg" data-cap="Doctoral certificate of RWTH Aachen University, English version, 23 September 2026. Web copy; the signatures and the date and place of birth are not shown."><img src="images/doctoral-certificate.jpg" alt="Certificate of RWTH Aachen University conferring the degree Doktor der Theoretischen Medizin (Dr. rer. medic.) on Athul Thomas, overall grade magna cum laude" width="919" height="1300" loading="lazy" decoding="async" /></button>
+            <figcaption>Doctoral certificate of RWTH Aachen University, English version, 23 September 2026. Web copy; the signatures and the date and place of birth are not shown.</figcaption></figure>
+        </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="outro">
+      <div class="wrap">
+        <h2 class="display">What comes next</h2>
+        <p>My current work is equivalent-circuit modelling and machine-learning analysis of the impedance data. Next, I aim to move from measuring these effects to explaining them, by investigating how pulsed electric fields act on membrane lipids and proteins and by building computational models that predict the tissue response.</p>
+        <div class="outro-actions">
+          <a class="btn btn-indigo" href="../index.html">See the full profile</a>
+          <a class="btn btn-ghost" href="../index.html#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="next" aria-label="Next page">
+      <div class="wrap">
+        <a class="next-link" href="../blog/index.html">
+          <span class="next-label">Next page</span>
+          <span class="next-title display">Blog</span>
+          <span class="next-sub">Notes on science, research and other interests</span>
+          <span class="next-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap">© 2026 Dr. Athul Thomas. Doctoral research funded by EU Horizon 2020, Marie Skłodowska-Curie grant No. 813192.</div></footer>
+
+  <script>
+  (function () {
+    var NS = 'http://www.w3.org/2000/svg';
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function all(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
+    function el(svg, tag, attrs, text) {
+      var e = document.createElementNS(NS, tag);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      if (text != null) e.textContent = text;
+      svg.appendChild(e); return e;
+    }
+    function path(svg, d, cls) { return el(svg, 'path', { d: d, 'class': cls, pathLength: 1 }); }
+    function curve(fx, fy, t0, t1, n) {
+      var d = '';
+      for (var i = 0; i <= n; i++) { var t = t0 + (t1 - t0) * i / n; d += (i ? 'L' : 'M') + fx(t).toFixed(1) + ' ' + fy(t).toFixed(1); }
+      return d;
+    }
+    function tanh(x) { var e = Math.exp(2 * x); return (e - 1) / (e + 1); }
+
+    (function () {
+      var d = 'M0 80H250', x = 250, i;
+      for (i = 0; i < 5; i++) { d += 'V30H' + (x + 26) + 'V80H' + (x + 70); x += 70; }
+      d += curve(function (t) { return x + t; }, function (t) { return 80 - 46 * Math.exp(-t / 150) * Math.sin(t / 22); }, 0, 1200 - x, 140).replace('M', 'L');
+      document.getElementById('introPath').setAttribute('d', d);
+    })();
+
+    var VIS = {
+      loop: function (s) {
+        path(s, 'M40 130H360M200 28V232', 'axis');
+        var Ec = 0.3, w = 0.24;
+        var d = curve(function (E) { return 200 + E * 140; }, function (E) { return 130 - 82 * tanh((E - Ec) / w); }, -1, 1, 70) +
+                curve(function (E) { return 200 - E * 140; }, function (E) { return 130 - 82 * tanh((-E + Ec) / w); }, -1, 1, 70).replace('M', 'L');
+        path(s, d, 'draw');
+        el(s, 'text', { x: 362, y: 148, 'text-anchor': 'end' }, 'electric field');
+        el(s, 'text', { x: 208, y: 38 }, 'polarisation');
+      },
+      wave: function (s) {
+        path(s, 'M30 186H370M30 198H370', 'axis');
+        el(s, 'rect', { x: 296, y: 170, width: 40, height: 14, rx: 3, fill: '#F4B942', 'class': 'fade' });
+        path(s, curve(function (x) { return x; }, function (x) { return 118 - 46 * Math.exp(-Math.pow((x - 170) / 62, 2)) * Math.sin(x / 8.5); }, 30, 330, 220), 'draw');
+        el(s, 'text', { x: 316, y: 220, 'text-anchor': 'middle', 'class': 'strong' }, 'sensor');
+        el(s, 'text', { x: 34, y: 220 }, 'structure');
+      },
+      decay: function (s) {
+        path(s, 'M46 24V220H370', 'axis');
+        path(s, 'M46 216H88' + curve(function (t) { return 88 + t; }, function (t) { return 216 - 178 * (1 - Math.exp(-t / 3)) * Math.exp(-t / 74); }, 0, 276, 160).replace('M', 'L'), 'draw');
+        path(s, 'M88 220V40', 'mark');
+        el(s, 'text', { x: 94, y: 36, 'class': 'hot-text' }, 'laser pulse');
+        el(s, 'text', { x: 368, y: 240, 'text-anchor': 'end' }, 'time');
+        el(s, 'text', { x: 54, y: 36 }, '');
+      },
+      field: function (s) {
+        var cx = 200, cy = 130, a = 62, k, i;
+        var b = a * 1.62, zd = '';
+        for (i = 0; i <= 120; i++) {
+          var th = i / 120 * 2 * Math.PI, s2 = Math.sin(2 * th);
+          var rr = Math.sqrt(a * a * Math.cos(2 * th) + Math.sqrt(Math.pow(b, 4) - Math.pow(a, 4) * s2 * s2));
+          zd += (i ? 'L' : 'M') + (cx + rr * Math.cos(th)).toFixed(1) + ' ' + (cy + rr * Math.sin(th)).toFixed(1);
+        }
+        el(s, 'path', { d: zd + 'Z', 'class': 'zone' });
+        for (k = 0; k < 9; k++) {
+          var al = k * Math.PI / 9;
+          [1, -1].forEach(function (sign) {
+            if (k === 0 && sign < 0) return;
+            var d;
+            if (k === 0) d = 'M' + (cx - a) + ' ' + cy + 'L' + (cx + a) + ' ' + cy;
+            else {
+              var c = -a / Math.tan(al), R = a / Math.sin(al);
+              var t1 = Math.atan2(-c, -a); if (t1 < Math.PI / 2) t1 += 2 * Math.PI;
+              var t2 = Math.atan2(-c, a);
+              d = curve(function (t) { return cx + R * Math.cos(t); }, function (t) { return cy - sign * (c + R * Math.sin(t)); }, t1, t2, 60);
+            }
+            path(s, d, 'draw thin');
+          });
+        }
+        el(s, 'circle', { cx: cx - a, cy: cy, r: 7, fill: '#F4B942' });
+        el(s, 'circle', { cx: cx + a, cy: cy, r: 6, fill: '#fff', stroke: '#1A1B4B', 'stroke-width': 2.5 });
+        el(s, 'text', { x: cx - a, y: cy - 14, 'text-anchor': 'middle', 'class': 'hot-text' }, '+');
+        el(s, 'text', { x: cx + a, y: cy - 14, 'text-anchor': 'middle', 'class': 'strong' }, '−');
+      },
+      t1: function (s) {
+        var x0 = 215, k = 5;
+        path(s, 'M' + x0 + ' 34V216', 'axis');
+        [['T1 relaxation time', -29, 76], ['T2 relaxation time', -12, 130], ['Diffusion coefficient (ADC)', 11, 184]].forEach(function (r) {
+          var neg = r[1] < 0, x1 = x0 + k * r[1];
+          path(s, 'M' + x0 + ' ' + r[2] + 'H' + x1, neg ? 'bar' : 'bar hot');
+          el(s, 'text', { x: neg ? x0 - 8 : x0 + 8, y: r[2] - 20, 'text-anchor': neg ? 'end' : 'start' }, r[0]);
+          el(s, 'text', { x: neg ? x1 - 8 : x1 + 8, y: r[2] + 5, 'text-anchor': neg ? 'end' : 'start', 'class': neg ? 'strong fade' : 'hot-text fade' }, (neg ? '\u2212' : '+') + Math.abs(r[1]) + '%');
+        });
+        el(s, 'text', { x: x0 - 8, y: 240, 'text-anchor': 'end' }, 'lower');
+        el(s, 'text', { x: x0 + 8, y: 240 }, 'higher');
+      },
+      relc: function (s) {
+        var D = {
+          100: [4, 4, 4, 4, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 6, 6, 6, 7, 9, 9, 10, 12, 12, 12, 12, 12, 12, 14, 10, 9, 6, 1, -1, -1, -1, 0, 0, 0, 0, 0],
+          200: [205, 205, 203, 205, 203, 203, 203, 203, 203, 205, 205, 206, 209, 211, 214, 216, 219, 222, 225, 229, 230, 232, 232, 230, 229, 225, 219, 213, 205, 198, 189, 179, 170, 160, 147, 138, 127, 115, 103, 92, 80, 69, 60, 52, 44, 34, 25, 19, 15, 12, 9, 7, 6, 5, 5, 4, 4, 5],
+          300: [593, 592, 585, 580, 576, 572, 572, 569, 572, 574, 576, 577, 584, 591, 600, 606, 612, 623, 635, 647, 658, 663, 666, 668, 662, 650, 636, 615, 592, 563, 535, 504, 472, 436, 401, 364, 321, 282, 240, 200, 166, 134, 108, 86, 70, 54, 43, 32, 26, 19, 15, 12, 10, 8, 8, 7, 7, 9],
+          400: [807, 796, 784, 772, 767, 760, 754, 749, 746, 743, 741, 740, 741, 746, 751, 760, 769, 779, 792, 804, 811, 818, 818, 811, 801, 784, 760, 731, 698, 662, 622, 584, 542, 499, 455, 408, 362, 314, 267, 221, 179, 144, 116, 93, 76, 58, 46, 35, 28, 21, 16, 13, 11, 9, 9, 8, 8, 10],
+          500: [848, 848, 842, 832, 822, 819, 814, 810, 807, 805, 807, 808, 811, 819, 826, 835, 847, 859, 873, 888, 896, 902, 904, 899, 888, 869, 843, 811, 776, 735, 692, 648, 601, 554, 505, 453, 400, 350, 297, 249, 205, 166, 132, 104, 79, 59, 45, 31, 21, 16, 13, 10, 8, 7, 7, 6, 6, 8],
+          600: [1045, 1052, 1047, 1042, 1037, 1034, 1029, 1026, 1025, 1023, 1025, 1026, 1031, 1040, 1047, 1059, 1068, 1082, 1096, 1111, 1120, 1127, 1130, 1125, 1112, 1090, 1060, 1018, 974, 923, 869, 814, 756, 696, 636, 571, 506, 443, 378, 314, 258, 208, 163, 127, 100, 76, 60, 46, 37, 27, 21, 18, 14, 12, 12, 10, 10, 13],
+          700: [1127, 1158, 1182, 1189, 1193, 1193, 1185, 1175, 1170, 1164, 1162, 1168, 1177, 1186, 1197, 1208, 1221, 1236, 1252, 1270, 1281, 1289, 1292, 1287, 1271, 1248, 1211, 1166, 1115, 1057, 991, 925, 856, 783, 712, 635, 557, 483, 405, 337, 271, 209, 168, 135, 110, 84, 67, 50, 40, 30, 24, 20, 15, 13, 13, 11, 11, 14],
+          800: [1157, 1189, 1219, 1234, 1236, 1230, 1225, 1221, 1219, 1217, 1219, 1224, 1232, 1245, 1260, 1275, 1291, 1308, 1321, 1335, 1344, 1347, 1346, 1337, 1318, 1291, 1251, 1197, 1146, 1085, 1015, 939, 870, 798, 727, 653, 574, 499, 425, 356, 294, 238, 191, 154, 124, 95, 76, 57, 46, 34, 27, 22, 18, 15, 15, 13, 13, 16],
+          1000: [1402, 1424, 1469, 1507, 1518, 1515, 1510, 1502, 1496, 1490, 1490, 1490, 1498, 1510, 1521, 1537, 1556, 1576, 1600, 1626, 1644, 1659, 1668, 1668, 1654, 1626, 1584, 1528, 1463, 1389, 1307, 1225, 1136, 1043, 952, 853, 752, 657, 561, 471, 390, 318, 255, 206, 165, 132, 106, 85, 68, 57, 47, 42, 36, 33, 31, 31, 33, 34]
+        };
+        function X(lf) { return 52 + lf * 48.96; }
+        function Y(v) { return 212 - v * 0.094; }
+        function line(a) { return a.map(function (v, i) { return (i ? 'L' : 'M') + X(1 + i * 0.1).toFixed(1) + ' ' + Y(v).toFixed(1); }).join(''); }
+        el(s, 'rect', { x: 52, y: 24, width: 48.96, height: 188, 'class': 'mute' });
+        el(s, 'text', { transform: 'translate(81 204) rotate(-90)', 'class': 'small' }, 'below 10 Hz: not drawn');
+        path(s, 'M52 20V212H384', 'axis');
+        path(s, 'M48 24H52M48 71H52M48 118H52M48 165H52' + [0, 1, 2, 3, 4, 5, 6].map(function (d) { return 'M' + X(d).toFixed(1) + ' 212V216'; }).join(''), 'axis');
+        [100, 200, 300, 400, 500, 600, 700, 800].forEach(function (v, i) {
+          path(s, line(D[v]), 'draw thin').setAttribute('style', 'stroke: rgba(26, 27, 75, ' + (0.3 + 0.08 * i).toFixed(2) + '); stroke-width: 1.5');
+        });
+        path(s, line(D[1000]), 'draw hot');
+        el(s, 'path', { d: 'M' + X(3).toFixed(1) + ' 212V30', 'class': 'mark' });
+        el(s, 'text', { transform: 'translate(10 118) rotate(-90)', 'text-anchor': 'middle' }, 'relative conductivity change (%)');
+        el(s, 'text', { x: 45, y: 28, 'text-anchor': 'end' }, '2000');
+        el(s, 'text', { x: 45, y: 122, 'text-anchor': 'end' }, '1000');
+        el(s, 'text', { x: 45, y: 216, 'text-anchor': 'end' }, '0');
+        el(s, 'text', { x: X(0), y: 232, 'text-anchor': 'middle' }, '1 Hz');
+        el(s, 'text', { x: X(3), y: 232, 'text-anchor': 'middle', 'class': 'hot-text' }, '1 kHz');
+        el(s, 'text', { x: X(6), y: 232, 'text-anchor': 'middle' }, '1 MHz');
+        el(s, 'text', { x: 384, y: 251, 'text-anchor': 'end' }, 'frequency');
+        el(s, 'text', { x: 206, y: 46, 'class': 'hot-text fade' }, '1000 V');
+        el(s, 'text', { x: 150, y: 208, 'class': 'fade' }, '100 V');
+        el(s, 'text', { x: 384, y: 46, 'text-anchor': 'end' }, 'pulse voltage');
+        el(s, 'text', { x: 384, y: 61, 'text-anchor': 'end' }, '100 V – 1000 V');
+      },
+      eit: function (s) {
+        var cab = [
+          'M94.0 39.0L100.0 41.6L108.2 45.1L118.1 49.3L129.0 54.0L140.6 58.9L152.3 63.9L163.5 68.7L173.7 73.1L182.5 76.8L189.2 79.7L194.1 81.8L197.6 83.3L200.1 84.3L201.8 85.0L202.7 85.4L203.3 85.6L203.6 85.8L203.9 85.9L204.3 86.2L205.2 86.7L206.3 87.4L207.2 88.1L208.1 88.8L208.8 89.5L209.5 90.2L210.1 90.8L210.6 91.4L211.1 92.0L211.5 92.4L211.8 92.8',
+          'M94.0 39.0L101.1 40.0L110.8 41.4L122.5 43.0L135.4 44.8L149.1 46.8L162.9 48.8L176.3 50.8L188.5 52.7L199.0 54.4L207.3 56.0L213.4 57.3L218.2 58.6L221.8 59.8L224.5 61.0L226.4 62.1L227.8 63.1L228.8 64.1L229.7 65.1L230.7 66.1L231.9 67.1L233.1 68.0L234.0 69.0L234.7 70.0L235.1 70.9L235.3 71.8L235.5 72.7L235.5 73.4L235.5 74.1L235.6 74.7L235.7 75.2',
+          'M94.0 39.0L102.8 39.2L114.8 39.3L129.2 39.4L145.3 39.5L162.3 39.7L179.4 40.0L195.9 40.4L211.0 40.9L224.1 41.6L234.3 42.5L241.9 43.7L247.8 45.1L252.3 46.8L255.6 48.6L257.9 50.5L259.6 52.4L260.8 54.3L261.8 56.1L262.8 57.7L264.1 59.1L265.3 60.3L266.1 61.5L266.4 62.6L266.4 63.7L266.2 64.6L265.8 65.5L265.3 66.3L264.9 67.0L264.6 67.6L264.5 68.1',
+          'M94.0 39.0L101.1 39.8L110.7 40.9L122.1 42.2L134.8 43.7L148.3 45.3L162.1 46.8L175.6 48.0L188.2 49.0L199.4 49.6L208.8 49.6L216.4 49.0L223.0 47.7L228.7 45.9L233.7 43.8L238.2 41.5L242.3 39.2L246.1 37.2L249.8 35.5L253.7 34.4L257.7 34.1L262.0 34.4L266.2 35.4L270.4 36.8L274.4 38.5L278.3 40.5L282.0 42.7L285.4 44.9L288.4 47.0L291.0 49.0L293.2 50.7L294.9 52.3L296.0 53.8L296.8 55.4L297.2 56.9L297.3 58.4L297.2 59.9L297.0 61.3L296.8 62.6L296.6 63.9L296.5 65.0L296.5 66.1L296.3 67.1L296.1 68.0L295.8 68.9L295.4 69.6L295.0 70.4L294.6 71.0L294.3 71.6L294.0 72.1L293.8 72.5',
+          'M94.0 39.0L101.8 39.0L112.1 39.1L124.4 39.1L138.1 39.2L152.8 39.3L167.8 39.3L182.5 39.3L196.5 39.1L209.2 38.9L220.0 38.6L229.3 37.9L237.8 36.9L245.6 35.5L252.8 34.1L259.4 32.6L265.6 31.4L271.5 30.4L277.1 29.9L282.5 30.0L287.9 30.9L293.1 32.7L298.1 35.2L302.8 38.5L307.3 42.2L311.5 46.1L315.3 50.3L318.7 54.3L321.7 58.2L324.3 61.6L326.4 64.5L327.8 67.0L328.6 69.2L328.9 71.3L328.7 73.2L328.2 74.9L327.5 76.6L326.7 78.1L325.8 79.4L325.1 80.7L324.6 81.9L324.2 83.0L323.7 83.9L323.1 84.7L322.4 85.4L321.8 86.0L321.1 86.5L320.5 86.9L320.0 87.2L319.5 87.5L319.2 87.8',
+          'M94.0 39.0L102.6 38.7L114.1 38.1L127.7 37.5L143.0 36.8L159.3 36.1L176.0 35.4L192.4 34.8L208.1 34.4L222.5 34.1L234.8 34.1L245.6 34.1L255.7 34.0L265.2 33.9L274.0 33.9L282.3 34.1L290.1 34.6L297.4 35.4L304.2 36.7L310.6 38.5L316.6 41.0L322.1 44.5L327.1 48.8L331.6 53.9L335.6 59.6L339.2 65.5L342.3 71.4L345.0 77.2L347.3 82.5L349.2 87.3L350.7 91.2L351.7 94.3L352.0 96.9L351.8 99.2L351.0 101.0L350.0 102.7L348.7 104.0L347.4 105.2L346.1 106.3L344.9 107.3L344.0 108.3L343.3 109.2L342.5 109.9L341.7 110.5L340.8 110.8L340.0 111.1L339.2 111.3L338.5 111.4L337.8 111.5L337.2 111.6L336.8 111.7',
+          'M94.0 39.0L103.7 39.2L116.7 39.3L132.1 39.4L149.4 39.6L167.8 39.8L186.6 40.2L205.1 40.7L222.6 41.4L238.4 42.4L251.8 43.6L263.3 45.1L273.9 46.6L283.7 48.3L292.7 50.2L300.9 52.2L308.5 54.6L315.5 57.2L322.0 60.2L327.9 63.7L333.5 67.5L338.4 72.2L342.6 77.7L346.1 83.8L349.0 90.4L351.4 97.2L353.4 104.0L355.0 110.4L356.3 116.4L357.5 121.5L358.4 125.7L359.1 129.0L359.2 131.6L358.8 133.7L358.2 135.3L357.2 136.6L356.1 137.5L355.0 138.2L353.8 138.9L352.8 139.5L351.9 140.1L351.1 140.7L350.3 141.1L349.4 141.3L348.4 141.3L347.5 141.2L346.6 141.0L345.8 140.9L345.0 140.7L344.4 140.5L343.9 140.5',
+          'M94.0 39.0L104.6 38.7L118.6 38.0L135.3 37.2L154.0 36.2L174.0 35.4L194.3 34.7L214.4 34.5L233.4 34.8L250.6 35.8L265.2 37.6L277.9 40.2L289.7 43.5L300.8 47.3L311.1 51.7L320.6 56.4L329.2 61.6L337.0 67.1L343.9 72.8L350.0 78.8L355.2 84.8L359.3 91.5L362.1 99.1L363.8 107.3L364.6 115.9L364.6 124.6L364.2 133.1L363.4 141.1L362.5 148.5L361.6 154.9L361.0 160.0L360.4 163.8L359.4 166.7L358.1 168.8L356.5 170.2L354.8 171.1L353.1 171.6L351.4 171.9L349.7 172.0L348.2 172.2L347.0 172.5L346.0 172.9L345.0 172.9L344.0 172.8L343.2 172.4L342.4 172.0L341.6 171.4L341.0 170.9L340.4 170.4L339.9 170.0L339.5 169.8',
+          'M94.0 39.0L98.9 48.4L105.2 61.0L112.6 76.0L121.0 92.9L130.0 110.7L139.4 128.8L148.9 146.5L158.4 163.0L167.5 177.5L176.0 189.4L184.2 199.2L192.5 207.9L200.8 215.6L209.0 222.4L217.3 228.3L225.5 233.2L233.5 237.4L241.5 240.6L249.2 243.2L256.8 244.9L264.3 245.5L272.1 244.6L280.0 242.5L287.7 239.4L295.3 235.7L302.4 231.7L309.1 227.6L315.1 223.6L320.2 220.2L324.4 217.5L327.6 215.3L329.7 213.3L331.0 211.3L331.7 209.4L331.8 207.7L331.6 206.0L331.2 204.5L330.7 203.1L330.3 201.8L330.1 200.6L329.9 199.6L329.5 198.7L329.0 198.0L328.3 197.4L327.5 196.8L326.7 196.4L325.9 196.1L325.1 195.8L324.6 195.5L324.2 195.2',
+          'M94.0 39.0L98.5 47.6L104.3 59.1L111.2 72.8L119.0 88.1L127.3 104.3L135.9 120.9L144.6 137.2L153.1 152.5L161.0 166.2L168.3 177.6L174.9 187.3L181.3 196.2L187.5 204.3L193.5 211.7L199.5 218.3L205.4 224.2L211.3 229.4L217.2 233.9L223.3 237.7L229.5 240.9L236.1 243.1L243.2 244.1L250.5 244.2L257.9 243.5L265.2 242.3L272.3 240.7L278.9 238.8L285.0 237.0L290.2 235.3L294.4 234.1L297.7 232.9L300.1 231.6L301.7 230.2L302.8 228.6L303.3 227.1L303.6 225.5L303.6 224.0L303.5 222.5L303.5 221.2L303.7 220.0L303.8 219.0L303.8 218.0L303.5 217.1L303.1 216.3L302.6 215.5L302.0 214.9L301.5 214.2L301.0 213.7L300.5 213.2L300.3 212.8',
+          'M94.0 39.0L98.3 46.7L103.9 57.0L110.6 69.3L118.1 83.0L126.1 97.6L134.3 112.6L142.5 127.2L150.2 141.1L157.3 153.7L163.4 164.3L168.6 173.4L173.2 181.9L177.3 189.7L181.2 196.9L184.8 203.5L188.4 209.6L192.0 215.0L195.8 220.0L200.0 224.4L204.5 228.4L209.7 231.6L215.4 234.1L221.5 235.9L227.8 237.1L234.2 237.9L240.3 238.3L246.2 238.4L251.6 238.3L256.3 238.2L260.1 238.1L263.1 237.9L265.5 237.3L267.3 236.5L268.6 235.4L269.5 234.1L270.1 232.8L270.6 231.4L271.0 230.1L271.4 228.9L271.9 227.9L272.3 227.0L272.6 226.0L272.6 225.1L272.6 224.2L272.4 223.3L272.2 222.4L272.0 221.7L271.7 221.0L271.6 220.4L271.5 219.9',
+          'M94.0 39.0L98.0 45.9L103.3 55.0L109.7 65.8L116.8 78.0L124.4 90.9L132.0 104.1L139.5 117.2L146.5 129.6L152.6 140.8L157.7 150.4L161.6 158.7L164.7 166.4L167.1 173.6L169.1 180.3L170.7 186.5L172.3 192.2L174.0 197.5L176.0 202.3L178.4 206.9L181.4 211.0L185.2 214.8L189.5 218.0L194.2 220.8L199.2 223.1L204.3 225.0L209.3 226.7L214.2 228.0L218.7 229.0L222.6 229.9L225.9 230.5L228.6 230.9L230.8 230.8L232.6 230.3L234.1 229.5L235.3 228.5L236.3 227.3L237.2 226.1L237.9 224.9L238.7 223.9L239.5 223.0L240.2 222.2L240.7 221.4L241.2 220.5L241.5 219.6L241.7 218.8L241.8 217.9L241.9 217.2L242.0 216.5L242.1 215.9L242.2 215.5',
+          'M94.0 39.0L98.3 45.0L104.2 53.0L111.2 62.5L119.0 73.1L127.3 84.5L135.6 96.0L143.6 107.4L150.9 118.1L157.0 127.8L161.7 135.9L164.9 142.9L166.9 149.1L168.1 154.8L168.5 160.0L168.5 164.7L168.4 169.0L168.2 173.1L168.4 177.0L169.0 180.7L170.4 184.3L172.5 187.8L175.1 191.1L178.0 194.1L181.1 196.9L184.4 199.5L187.7 201.8L190.8 203.8L193.8 205.6L196.5 207.1L198.8 208.3L200.8 209.2L202.5 209.6L204.0 209.7L205.3 209.5L206.6 209.1L207.6 208.5L208.7 207.8L209.6 207.2L210.5 206.6L211.4 206.1L212.3 205.6L213.0 205.0L213.7 204.4L214.3 203.7L214.9 203.0L215.4 202.3L215.8 201.6L216.2 201.0L216.5 200.5L216.8 200.2',
+          'M94.0 39.0L98.0 46.8L103.2 57.4L109.5 70.2L116.6 84.4L124.1 99.5L131.7 114.6L139.2 129.1L146.4 142.3L152.8 153.5L158.2 162.2L162.9 168.3L167.2 172.8L171.1 176.0L174.8 178.0L178.1 179.1L181.2 179.5L184.0 179.6L186.6 179.6L188.9 179.7L191.1 180.1L192.9 180.6L194.4 180.7L195.6 180.4L196.5 180.0L197.2 179.3L197.7 178.6L198.1 177.8L198.5 177.2L198.8 176.6L199.2 176.3',
+          'M94.0 39.0L98.0 44.8L103.3 52.7L109.7 62.2L116.8 72.7L124.4 83.9L132.1 95.1L139.6 105.9L146.6 115.8L152.9 124.3L158.0 130.9L162.1 135.7L165.7 139.3L168.9 142.0L171.6 143.9L174.0 145.2L176.1 145.9L178.0 146.4L179.7 146.8L181.4 147.3L183.1 147.9L184.7 148.6L186.1 148.9L187.3 149.1L188.3 149.0L189.2 148.8L189.9 148.5L190.6 148.1L191.1 147.8L191.6 147.6L192.1 147.5',
+          'M94.0 39.0L98.8 43.0L105.3 48.4L113.0 54.9L121.7 62.2L130.8 69.9L140.1 77.6L149.0 85.1L157.2 91.9L164.3 97.8L169.9 102.4L174.1 105.7L177.4 108.3L179.9 110.2L181.8 111.6L183.2 112.5L184.3 113.1L185.2 113.6L186.0 114.0L186.9 114.5L188.1 115.1L189.3 115.8L190.5 116.4L191.6 116.9L192.5 117.2L193.4 117.5L194.2 117.6L194.9 117.8L195.5 117.9L196.1 118.0L196.5 118.2'
+        ];
+        el(s, 'circle', { cx: 268, cy: 144, r: 76, 'class': 'water' });
+        cab.forEach(function (d) { path(s, d, 'draw thin'); });
+        path(s, 'M192 144A76 76 0 1 1 344 144A76 76 0 1 1 192 144', 'draw');
+        [[211.8, 92.8], [235.7, 75.2], [264.5, 68.1], [293.8, 72.5], [319.2, 87.8], [336.8, 111.7], [343.9, 140.5], [339.5, 169.8], [324.2, 195.2], [300.3, 212.8], [271.5, 219.9], [242.2, 215.5], [216.8, 200.2], [199.2, 176.3], [192.1, 147.5], [196.5, 118.2]].forEach(function (p) { el(s, 'circle', { cx: p[0], cy: p[1], r: 3.2, 'class': 'pin' }); });
+        el(s, 'ellipse', { cx: 290, cy: 146, rx: 17, ry: 12, transform: 'rotate(-24 290 146)', 'class': 'spud fade' });
+        el(s, 'text', { x: 290, y: 146 - 19, 'text-anchor': 'middle', 'class': 'hot-text fade' }, 'potato');
+        el(s, 'text', { x: 268 - 34, y: 144 + 22, 'text-anchor': 'middle' }, 'solution');
+        el(s, 'text', { x: 268, y: 144 - 46, 'text-anchor': 'middle' }, 'ring of electrodes');
+        el(s, 'rect', { x: 20, y: 24, width: 74, height: 30, rx: 5, 'class': 'unit' });
+        el(s, 'text', { x: 57, y: 43, 'text-anchor': 'middle', 'class': 'strong' }, 'instrument');
+        el(s, 'rect', { x: 20, y: 146, width: 86, height: 86, rx: 6, 'class': 'screen' });
+        el(s, 'circle', { cx: 63, cy: 189, r: 39, 'class': 'screen-rim' });
+        [[26, 0.16], [18, 0.34], [10, 0.95]].forEach(function (b) {
+          el(s, 'circle', { cx: 74.3, cy: 190.0, r: b[0], 'class': 'fade', style: 'fill: rgba(244, 185, 66, ' + b[1] + ')' });
+        });
+        el(s, 'text', { x: 20, y: 250 }, 'reconstructed image');
+      },
+      band: function (s) {
+        path(s, 'M46 24V220H370', 'axis');
+        function mid(x) { return 190 - 0.4 * (x - 46) - 16 * Math.sin((x - 46) / 70); }
+        function half(x) { return 10 + 0.085 * (x - 46); }
+        var up = curve(function (x) { return x; }, function (x) { return mid(x) - half(x); }, 46, 366, 60);
+        var dn = curve(function (x) { return 412 - x; }, function (x) { return mid(412 - x) + half(412 - x); }, 46, 366, 60).replace('M', 'L');
+        el(s, 'path', { d: up + dn + 'Z', 'class': 'band' });
+        path(s, curve(function (x) { return x; }, mid, 46, 366, 60), 'draw');
+        [[70, 6], [104, -7], [140, 4], [176, -9], [212, 8], [250, -5], [288, 12], [326, -14]].forEach(function (p) {
+          el(s, 'circle', { cx: p[0], cy: mid(p[0]) + p[1], r: 3.6, 'class': 'dot' });
+        });
+        el(s, 'text', { x: 300, y: 54, 'class': 'strong' }, 'prediction');
+        el(s, 'text', { x: 232, y: 196, 'class': 'hot-text' }, 'uncertainty band');
+      }
+    };
+
+    var chapters = all('.chapter');
+    chapters.forEach(function (ch) {
+      var svg = ch.querySelector('svg.plot'), make = VIS[ch.getAttribute('data-vis')];
+      if (svg && make) make(svg);
+    });
+
+    var story = document.getElementById('story');
+    var fill = document.querySelector('.thread-fill');
+    var near = [];
+    var ticking = false;
+
+    if (reduce) {
+      chapters.forEach(function (ch) { ch.style.setProperty('--p', 1); ch.classList.add('in'); });
+      fill.style.setProperty('--t', 1);
+      return;
+    }
+
+    function update() {
+      ticking = false;
+      var vh = window.innerHeight, i, r;
+      var sr = story.getBoundingClientRect();
+      var t = (vh * 0.5 - sr.top) / sr.height;
+      fill.style.setProperty('--t', Math.max(0, Math.min(1, t)).toFixed(4));
+      for (i = 0; i < near.length; i++) {
+        var ch = near[i]; r = ch.getBoundingClientRect();
+        var art = ch.querySelector('.vis').getBoundingClientRect();
+        var p = (vh * 0.92 - art.top) / (vh * 0.55);
+        p = Math.max(0, Math.min(1, p));
+        ch.style.setProperty('--p', p.toFixed(3));
+        if (r.top < vh * 0.72) ch.classList.add('in');
+      }
+    }
+    function request() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          var idx = near.indexOf(en.target);
+          if (en.isIntersecting && idx < 0) near.push(en.target);
+          if (!en.isIntersecting && idx >= 0) near.splice(idx, 1);
+        });
+        request();
+      }, { rootMargin: '20% 0px 20% 0px' });
+      chapters.forEach(function (ch) { io.observe(ch); });
+    } else {
+      near = chapters.slice();
+    }
+    window.addEventListener('scroll', request, { passive: true });
+    window.addEventListener('resize', request);
+    update();
+  })();
+</script>
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged photo">
+    <figure><img alt="" /><figcaption><span></span><button type="button">Close</button></figcaption></figure>
+  </dialog>
+  <script>
+  (function () {
+
+    var box = document.getElementById('lightbox');
+    if (box && box.showModal) {
+      var big = box.querySelector('img'), cap = box.querySelector('figcaption span');
+      Array.prototype.forEach.call(document.querySelectorAll('.zoom'), function (b) {
+        b.addEventListener('click', function () {
+          big.src = b.getAttribute('data-full');
+          big.alt = b.querySelector('img').alt;
+          cap.textContent = b.getAttribute('data-cap');
+          box.showModal();
+        });
+      });
+      box.querySelector('button').addEventListener('click', function () { box.close(); });
+      box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+    }
+
+    var clips = Array.prototype.slice.call(document.querySelectorAll('.media-clip video'));
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (clips.length && !still && 'IntersectionObserver' in window) {
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          var v = en.target;
+          if (en.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          else v.pause();
+        });
+      }, { threshold: 0.5 });
+      clips.forEach(function (v) { seen.observe(v); });
+    }
+  })();
+</script>
+</body>
+</html>

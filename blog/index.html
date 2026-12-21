@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Dr. Athul Thomas</title>
+  <meta name="description" content="Blog of Dr. Athul Thomas: notes on science, research and other interests." />
+  <meta name="theme-color" content="#111236" />
+  <link rel="canonical" href="https://athulthomas.live/blog/" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Blog — Dr. Athul Thomas" />
+  <meta property="og:description" content="Notes on science, research and other interests." />
+  <meta property="og:url" content="https://athulthomas.live/blog/" />
+  <meta property="og:image" content="https://athulthomas.live/assets/og-image.jpg" />
+  <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face { font-family: "Archivo Variable"; font-style: normal; font-display: swap; font-weight: 400 700; font-stretch: 100% 125%;
+      src: url("../assets/fonts/archivo-latin-ext.woff2") format("woff2"); unicode-range: U+0141-0142; }
+    @font-face { font-family: "Archivo Variable"; font-style: normal; font-display: swap; font-weight: 400 700; font-stretch: 100% 125%;
+      src: url("../assets/fonts/archivo-latin.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+    @font-face { font-family: "Archivo Variable"; font-style: italic; font-display: swap; font-weight: 400 700;
+      src: url("../assets/fonts/archivo-latin-italic.woff2") format("woff2"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+
+    :root {
+      --indigo: #1A1B4B;
+      --indigo-deep: #111236;
+      --amber: #F4B942;
+      --amber-deep: #B97A00;
+      --paper: #F3F4FA;
+      --ink: #1B1C36;
+      --muted: #585A78;
+      --lilac: #BAB9F6;
+      --line: #DADCEC;
+      --link: #3235B5;
+      --font: "Archivo Variable", "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --focus: #3235B5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; font-family: var(--font); font-size: 1.0625rem; line-height: 1.6; color: var(--ink); background: var(--indigo-deep); font-variant-numeric: tabular-nums; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    a { color: var(--link); text-underline-offset: 0.18em; }
+    svg, img { display: block; max-width: 100%; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding-left: clamp(1.5rem, 4vw, 3rem); padding-right: clamp(1.5rem, 4vw, 3rem); }
+    .display { font-stretch: 120%; font-weight: 620; letter-spacing: -0.012em; line-height: 1.08; }
+
+    .nav { flex: none; position: relative; z-index: 50; background: var(--indigo-deep); color: #fff; border-bottom: 1px solid rgba(186, 185, 246, 0.2); --focus: var(--amber); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 0.4rem 1.5rem; min-height: 64px; flex-wrap: wrap; }
+    .nav-brand { color: #fff; text-decoration: none; font-stretch: 118%; font-weight: 650; font-size: 1.15rem; letter-spacing: -0.01em; white-space: nowrap; }
+    .nav-brand small { font-stretch: 100%; font-weight: 400; font-size: 0.85rem; color: var(--lilac); margin-left: 0.5rem; }
+    .nav-menu { display: flex; align-items: center; gap: 1.35rem; padding: 0.4rem 0; }
+    .nav-menu a:not(.btn) { color: #DCDCF7; text-decoration: none; font-size: 0.97rem; font-weight: 500; padding: 0.35rem 0; border-bottom: 2px solid transparent; white-space: nowrap; }
+    .nav-menu a:not(.btn):hover, .nav-menu a[aria-current="page"] { color: #fff; border-bottom-color: var(--amber); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0.65rem 1.4rem; border-radius: 999px; border: 2px solid transparent; font-weight: 600; font-size: 1rem; line-height: 1.2; text-decoration: none; white-space: nowrap; transition: background-color 0.18s, border-color 0.18s; }
+    .btn-amber { background: var(--amber); color: var(--indigo); }
+    .btn-amber:hover { background: #FFD071; }
+    .btn-small { min-height: 38px; padding: 0.4rem 1rem; font-size: 0.95rem; }
+    @media (max-width: 620px) { .nav-brand small, .nav-menu .btn { display: none; } .nav-menu { gap: 1.1rem; } }
+
+    .stage { position: relative; flex: 1; min-height: 0; overflow: hidden; --focus: var(--amber); }
+    .scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .cloud { animation: drift 160s linear infinite; }
+    .cloud.c2 { animation-duration: 220s; animation-delay: -80s; }
+    .cloud.c3 { animation-duration: 280s; animation-delay: -190s; }
+    @keyframes drift { from { transform: translateX(-460px); } to { transform: translateX(2100px); } }
+    .ripple { animation: ripple 10s ease-in-out infinite alternate; }
+    .ripple.r2 { animation-duration: 13s; animation-delay: -4s; }
+    .ripple.r3 { animation-duration: 16s; animation-delay: -7s; }
+    @keyframes ripple { from { transform: translateX(-22px); } to { transform: translateX(22px); } }
+    .glint { animation: glint 5s ease-in-out infinite alternate; }
+    @keyframes glint { from { opacity: 0.55; transform: translateX(-8px); } to { opacity: 0.95; transform: translateX(8px); } }
+    .star { animation: twinkle 6s ease-in-out infinite alternate; }
+    .star:nth-child(2n) { animation-delay: -2s; } .star:nth-child(3n) { animation-delay: -4s; }
+    @keyframes twinkle { from { opacity: 0.25; } to { opacity: 0.9; } }
+    .sway { transform-origin: 0 0; animation: sway 9s ease-in-out infinite alternate; }
+    .sway.s2 { animation-duration: 11s; animation-delay: -3s; }
+    @keyframes sway { from { transform: rotate(-1.5deg); } to { transform: rotate(1.7deg); } }
+
+    .desk { position: absolute; inset: 0; overflow: auto; padding: clamp(1.4rem, 5vh, 3rem) 0 2rem; color: #fff; }
+    .desk h1 { font-size: clamp(1.9rem, 3.6vw, 2.9rem); max-width: 14ch; text-wrap: balance; }
+    .desk-sub { margin-top: 0.7rem; color: #DCDCF7; max-width: 60ch; }
+    .icons { list-style: none; margin-top: clamp(1.4rem, 4vh, 2.4rem); display: grid; grid-template-columns: repeat(3, 128px); gap: 1rem 0.5rem; width: max-content; }
+    .icon { width: 128px; background: none; border: 0; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; padding: 0.6rem 0.3rem; border-radius: 14px; color: #fff; transition: background-color 0.18s, transform 0.18s; }
+    .icon:hover { background: rgba(255, 255, 255, 0.12); transform: translateY(-2px); }
+    .icon svg { width: 68px; height: 56px; filter: drop-shadow(0 6px 8px rgba(8, 9, 40, 0.45)); }
+    .icon span { font-weight: 600; font-size: 0.97rem; line-height: 1.25; text-align: center; text-shadow: 0 1px 6px rgba(8, 9, 40, 0.7); }
+    .icon small { font-size: 0.8rem; color: var(--lilac); margin-top: -0.3rem; text-shadow: 0 1px 6px rgba(8, 9, 40, 0.7); }
+    .status { margin-top: 1rem; color: #fff; max-width: 44ch; }
+
+    .win { position: absolute; z-index: 10; left: 0; top: 0; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 28px 70px rgba(6, 7, 34, 0.55); overflow: hidden; animation: winin 0.24s ease-out; --focus: #3235B5; }
+    @keyframes winin { from { opacity: 0; scale: 0.96; } to { opacity: 1; scale: 1; } }
+    .win-bar { flex: none; display: flex; align-items: center; gap: 0.7rem; padding: 0.55rem 0.6rem 0.55rem 1.1rem; background: var(--paper); border-bottom: 1px solid var(--line); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+    .win.dragging .win-bar { cursor: grabbing; }
+    .win-dot { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--amber); }
+    .win-title { flex: 1; min-width: 0; font-stretch: 115%; font-weight: 620; font-size: 1rem; color: var(--indigo); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .win-close { flex: none; height: 34px; padding: 0 0.95rem; border-radius: 999px; border: 2px solid var(--indigo); background: transparent; color: var(--indigo); font-weight: 600; font-size: 0.9rem; line-height: 1; }
+    .win-close:hover { background: rgba(26, 27, 75, 0.08); }
+    .win-body { flex: 1; overflow: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 1.3rem 1.5rem 1.8rem; }
+
+    .files { list-style: none; }
+    .files li + li { border-top: 1px solid var(--line); }
+    .file { width: 100%; text-align: left; background: none; border: 0; padding: 1rem 0.6rem; border-radius: 10px; display: block; color: var(--ink); }
+    .file:hover { background: var(--paper); }
+    .file b { display: block; font-stretch: 115%; font-weight: 620; font-size: 1.12rem; line-height: 1.25; color: var(--indigo); }
+    .file i { display: block; font-style: normal; font-size: 0.86rem; color: var(--muted); margin-top: 0.25rem; }
+    .file em { display: block; font-style: normal; font-size: 0.96rem; color: #3A3C5C; margin-top: 0.3rem; }
+    .note { color: var(--muted); padding: 0.6rem 0.2rem; }
+
+    .post { max-width: 68ch; margin: 0 auto; }
+    .post-meta { font-size: 0.92rem; color: var(--muted); margin-bottom: 0.5rem; }
+    .post h1 { font-stretch: 120%; font-weight: 620; letter-spacing: -0.012em; font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.1; color: var(--indigo); margin-bottom: 1.2rem; text-wrap: balance; }
+    .post h2 { font-stretch: 118%; font-weight: 620; font-size: 1.4rem; line-height: 1.2; color: var(--indigo); margin: 2rem 0 0.7rem; }
+    .post h3 { font-stretch: 115%; font-weight: 620; font-size: 1.14rem; color: var(--indigo); margin: 1.5rem 0 0.4rem; }
+    .post p, .post ul, .post ol, .post blockquote, .post pre, .post figure { margin-bottom: 1rem; }
+    .post ul, .post ol { padding-left: 1.3rem; }
+    .post li { margin-bottom: 0.3rem; }
+    .post blockquote { border-left: 3px solid var(--amber); padding: 0.1rem 0 0.1rem 1rem; color: #3A3C5C; }
+    .post code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; background: var(--paper); padding: 0.08em 0.35em; border-radius: 5px; }
+    .post pre { background: var(--paper); border: 1px solid var(--line); padding: 0.9rem 1rem; border-radius: 10px; overflow: auto; }
+    .post pre code { background: none; padding: 0; }
+    .post figure { margin-top: 1.4rem; margin-bottom: 1.5rem; }
+    .post img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+    .post figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 0.5rem; line-height: 1.45; }
+    .post hr { border: 0; border-top: 1px solid var(--line); margin: 1.8rem 0; }
+    .more { max-width: 68ch; margin: 2.2rem auto 0; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+    .more h2 { font-stretch: 115%; font-weight: 620; font-size: 1rem; color: var(--muted); margin-bottom: 0.3rem; }
+
+    @media (min-width: 761px) and (max-height: 800px) {
+      .desk { padding-top: clamp(1rem, 3vh, 1.6rem); }
+      .icons { margin-top: 1rem; gap: 0.2rem 0.5rem; }
+      .icon { padding: 0.45rem 0.3rem; gap: 0.35rem; }
+      .icon svg { width: 58px; height: 48px; }
+    }
+
+    @media (max-width: 760px) {
+      .icons { grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; max-width: 380px; }
+      .icon { width: 100%; }
+      .win { left: 0 !important; top: 0 !important; right: 0; bottom: 0; width: auto !important; height: auto !important; transform: none !important; border-radius: 0; border: 0; animation: sheetin 0.26s ease-out; }
+      @keyframes sheetin { from { opacity: 0; translate: 0 24px; } to { opacity: 1; translate: 0 0; } }
+      .win-bar { cursor: default; padding: 0.7rem 0.7rem 0.7rem 1.1rem; }
+      .win-close { height: 40px; }
+      .win-body { padding: 1.2rem 1.25rem 2rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cloud, .ripple, .glint, .star, .sway, .win { animation: none !important; }
+      .icon { transition: none; }
+    }
+    @media print {
+      body { display: block; height: auto; overflow: visible; background: #fff; }
+      .nav, .scene, .desk { display: none; }
+      .stage { overflow: visible; }
+      .win { position: static; box-shadow: none; border: 0; width: auto !important; height: auto !important; transform: none !important; }
+      .win-bar { display: none; }
+      .win-body { overflow: visible; }
+    }
+
+    .nav-menu { gap: 0.5rem; }
+    .nav-menu a:not(.btn) { color: #fff; font-size: 1rem; font-weight: 600; line-height: 1.2; padding: 0.46rem 0.95rem; border: 1.5px solid rgba(186, 185, 246, 0.42); border-radius: 999px; transition: border-color 0.18s, background-color 0.18s, color 0.18s; }
+    .nav-menu a:not(.btn):hover { border-color: var(--amber); color: #fff; }
+    .nav-menu a.is-here, .nav-menu a.is-here:hover { background: var(--amber); border-color: var(--amber); color: #111236; }
+    @media (max-width: 1180px) { .nav-menu { gap: 0.5rem; } .nav-menu a:not(.btn) { font-size: 1rem; padding: 0.46rem 0.95rem; } }
+    @media (max-width: 400px) { .nav-menu { gap: 0.4rem; } .nav-menu a:not(.btn) { font-size: 0.95rem; padding: 0.42rem 0.75rem; } }
+</style>
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="../index.html">Dr. rer. medic. Athul Thomas</a>
+      <div class="nav-menu">
+        <a href="../index.html">Profile</a>
+        <a href="../research/index.html">Research life</a>
+        <a href="index.html" class="is-here" aria-current="page">Blog</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="stage" id="stage">
+    <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#111236" /><stop offset="0.3" stop-color="#1F2060" /><stop offset="0.56" stop-color="#4B46A0" />
+          <stop offset="0.76" stop-color="#9D8FD6" /><stop offset="0.9" stop-color="#EBC08F" /><stop offset="1" stop-color="#F4B942" />
+        </linearGradient>
+        <linearGradient id="gSea" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#C9A070" /><stop offset="0.1" stop-color="#7C6CB4" /><stop offset="0.42" stop-color="#2E2F7C" /><stop offset="1" stop-color="#14153F" />
+        </linearGradient>
+        <radialGradient id="gSun" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#FFE9B0" stop-opacity="0.95" /><stop offset="0.4" stop-color="#F8C766" stop-opacity="0.5" /><stop offset="1" stop-color="#F4B942" stop-opacity="0" />
+        </radialGradient>
+        <path id="frond" d="M0 0 C 70 -58 170 -52 250 22 C 165 -14 82 -12 0 0 Z" />
+        <path id="leaf" d="M0 0 C -46 -70 -30 -170 20 -230 C 64 -160 58 -66 0 0 Z" />
+        <g id="cloudShape"><ellipse cx="0" cy="0" rx="130" ry="26" /><ellipse cx="-60" cy="-16" rx="70" ry="26" /><ellipse cx="40" cy="-24" rx="90" ry="32" /><ellipse cx="120" cy="-6" rx="66" ry="20" /></g>
+      </defs>
+
+      <rect width="1600" height="560" fill="url(#gSky)" />
+      <g fill="#FFFFFF">
+        <circle class="star" cx="140" cy="70" r="2" /><circle class="star" cx="330" cy="140" r="1.6" /><circle class="star" cx="520" cy="60" r="2.2" />
+        <circle class="star" cx="700" cy="120" r="1.5" /><circle class="star" cx="880" cy="50" r="2" /><circle class="star" cx="1060" cy="150" r="1.6" />
+        <circle class="star" cx="1240" cy="80" r="2.2" /><circle class="star" cx="1420" cy="130" r="1.6" /><circle class="star" cx="1520" cy="50" r="2" />
+        <circle class="star" cx="240" cy="230" r="1.4" /><circle class="star" cx="1330" cy="220" r="1.4" /><circle class="star" cx="790" cy="210" r="1.3" />
+      </g>
+      <circle cx="1050" cy="548" r="300" fill="url(#gSun)" />
+      <circle cx="1050" cy="548" r="74" fill="#FFE7A6" />
+
+      <g fill="#BAB9F6" opacity="0.5">
+        <g transform="translate(0 300)"><use href="#cloudShape" class="cloud" /></g>
+        <g transform="translate(0 380) scale(0.7)"><use href="#cloudShape" class="cloud c2" /></g>
+      </g>
+      <g fill="#F7D49A" opacity="0.5"><g transform="translate(0 456) scale(1.1 0.8)"><use href="#cloudShape" class="cloud c3" /></g></g>
+
+      <path d="M430 548 C 520 478 600 462 680 496 C 730 452 820 444 890 492 C 930 512 960 532 990 548 Z" fill="#3A3990" />
+      <path d="M1240 548 C 1300 512 1360 506 1410 526 C 1450 518 1490 530 1520 548 Z" fill="#4A479E" />
+
+      <rect y="546" width="1600" height="264" fill="url(#gSea)" />
+      <g fill="none" stroke="#FFE7A6" stroke-linecap="round" class="glint">
+        <path d="M990 566 h120 M1006 584 h88 M984 604 h132 M1012 626 h76 M992 650 h116 M1020 676 h60 M1000 704 h100" stroke-width="4" />
+      </g>
+      <g fill="none" stroke="#BAB9F6" stroke-linecap="round">
+        <path class="ripple" d="M240 590 h150 M560 590 h90 M1300 590 h170" stroke-width="3" opacity="0.3" />
+        <path class="ripple r2" d="M100 640 h200 M500 640 h240 M1220 640 h240" stroke-width="3.5" opacity="0.24" />
+        <path class="ripple r3" d="M60 700 h260 M470 700 h180 M1280 700 h220" stroke-width="4" opacity="0.2" />
+      </g>
+
+      <path d="M0 772 C 260 720 520 744 800 772 C 1080 800 1340 764 1600 734 V900 H0 Z" fill="#BAB9F6" opacity="0.35" />
+      <path d="M0 786 C 260 734 520 760 800 786 C 1080 812 1340 776 1600 748 V900 H0 Z" fill="#22235E" />
+      <path d="M0 848 C 320 814 620 834 900 852 C 1180 868 1400 852 1600 828 V900 H0 Z" fill="#151640" />
+
+      <g transform="translate(1392 846)">
+        <path d="M0 0 C -22 -150 -4 -300 62 -430 L 84 -420 C 30 -296 18 -150 36 0 Z" fill="#0D0E2C" />
+        <g transform="translate(74 -428)"><g class="sway">
+          <use href="#frond" fill="#0D0E2C" transform="rotate(-158) scale(1.25)" />
+          <use href="#frond" fill="#15163F" transform="rotate(-118) scale(1.2)" />
+          <use href="#frond" fill="#0D0E2C" transform="rotate(-74) scale(1.1)" />
+          <use href="#frond" fill="#1B1C52" transform="rotate(-28) scale(1.25)" />
+          <use href="#frond" fill="#0D0E2C" transform="rotate(14) scale(1.2)" />
+          <use href="#frond" fill="#15163F" transform="rotate(172) scale(1.15)" />
+          <use href="#frond" fill="#1B1C52" transform="rotate(204) scale(1.05)" />
+          <circle r="13" fill="#0D0E2C" />
+        </g></g>
+      </g>
+
+      <g transform="translate(-10 910)"><g class="sway s2">
+        <use href="#leaf" fill="#0D0E2C" transform="rotate(34) scale(1.5)" />
+        <use href="#leaf" fill="#1B1C52" transform="rotate(62) scale(1.25)" />
+        <use href="#leaf" fill="#15163F" transform="rotate(8) scale(1.2)" />
+        <use href="#leaf" fill="#24256B" transform="rotate(84) scale(0.95)" />
+      </g></g>
+    </svg>
+
+    <main class="desk" id="desk">
+      <div class="wrap">
+        <h1 class="display">Blog</h1>
+        <p class="desk-sub">Notes on science, research and other interests.</p>
+        <ul class="icons" id="icons"></ul>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </main>
+
+    <div id="windows"></div>
+  </div>
+
+  <script>
+  (function () {
+    var POSTS = 'posts/';
+    var DATA = window.BLOG_DATA || null;
+    var phone = window.matchMedia('(max-width: 760px)');
+    var stage = document.getElementById('stage');
+    var iconsEl = document.getElementById('icons');
+    var statusEl = document.getElementById('status');
+    var layer = document.getElementById('windows');
+    var folders = [];
+    var notes = [];
+    var cache = {}, wins = [], zTop = 10;
+    var COLORS = ['#BAB9F6'];
+
+    function getText(path) {
+      if (cache[path]) return cache[path];
+      var p;
+      if (DATA) p = DATA[path] != null ? Promise.resolve(DATA[path]) : Promise.reject(new Error('missing'));
+      else p = fetch(POSTS + path, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
+      cache[path] = p;
+      return p;
+    }
+    function pretty(name) {
+      var s = name.replace(/\.md$/, '').replace(/[-_]+/g, ' ');
+      return s.charAt(0).toUpperCase() + s.slice(1);
+    }
+    function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+    function parsePost(text, path) {
+      var meta = {}, body = text.replace(/\r\n/g, '\n');
+      var m = body.match(/^((?:[A-Za-z]+:[^\n]*\n)+)---[ \t]*\n/);
+      if (m) {
+        m[1].split('\n').forEach(function (line) {
+          var i = line.indexOf(':');
+          if (i > 0) meta[line.slice(0, i).trim().toLowerCase()] = line.slice(i + 1).trim();
+        });
+        body = body.slice(m[0].length);
+      }
+      if (!meta.title) {
+        var h = body.match(/^#\s+(.+)$/m);
+        meta.title = h ? h[1] : pretty(path.split('/').pop());
+        if (h) body = body.replace(h[0], '');
+      }
+      return { path: path, title: meta.title, date: meta.date || '', summary: meta.summary || '', body: body };
+    }
+    function niceDate(d) {
+      var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d);
+      if (!m) return d;
+      var months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+      return parseInt(m[3], 10) + ' ' + months[parseInt(m[2], 10) - 1] + ' ' + m[1];
+    }
+    function loadFolder(f) {
+      if (!f.posts) {
+        f.posts = Promise.all(f.paths.map(function (p) { return getText(p).then(function (t) { return parsePost(t, p); }, function () { return null; }); })).then(function (posts) {
+          return posts.filter(Boolean).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+        });
+      }
+      return f.posts;
+    }
+
+    function safeUrl(u, base) {
+      u = u.trim();
+      if (/^(https?:|mailto:|data:image\/)/i.test(u)) return u;
+      if (/^[a-z][a-z0-9+.-]*:/i.test(u)) return '#';
+      if (u.charAt(0) === '#' || u.charAt(0) === '/') return u;
+      return base + u;
+    }
+    function inline(s, base) {
+      var codes = [];
+      s = s.replace(/`([^`]+)`/g, function (_, c) { codes.push(c); return '\u0000' + (codes.length - 1) + '\u0000'; });
+      s = esc(s);
+      s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, function (_, alt, src) { return '<img src="' + safeUrl(src, base) + '" alt="' + alt + '" loading="lazy">'; });
+      s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function (_, t, href) {
+        var url = safeUrl(href, base), ext = /^https?:/i.test(url);
+        return '<a href="' + url + '"' + (ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + t + '</a>';
+      });
+      s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*/g, '$1<em>$2</em>');
+      return s.replace(/\u0000(\d+)\u0000/g, function (_, i) { return '<code>' + esc(codes[+i]) + '</code>'; });
+    }
+    function markdown(src, base) {
+      var lines = src.replace(/\r\n/g, '\n').split('\n'), out = [], i = 0, m;
+      while (i < lines.length) {
+        var line = lines[i];
+        if (/^```/.test(line)) {
+          var code = []; i++;
+          while (i < lines.length && !/^```/.test(lines[i])) code.push(lines[i++]);
+          i++; out.push('<pre><code>' + esc(code.join('\n')) + '</code></pre>'); continue;
+        }
+        if ((m = /^(#{1,3})\s+(.*)$/.exec(line))) { var lv = m[1].length + 1; out.push('<h' + lv + '>' + inline(m[2], base) + '</h' + lv + '>'); i++; continue; }
+        if (/^\s*(---|\*\*\*)\s*$/.test(line)) { out.push('<hr>'); i++; continue; }
+        if ((m = /^!\[([^\]]*)\]\(([^)\s]+)\)\s*$/.exec(line))) {
+          out.push('<figure>' + inline(line.trim(), base) + (m[1] ? '<figcaption>' + esc(m[1]) + '</figcaption>' : '') + '</figure>'); i++; continue;
+        }
+        if (/^>\s?/.test(line)) {
+          var q = [];
+          while (i < lines.length && /^>\s?/.test(lines[i])) q.push(lines[i++].replace(/^>\s?/, ''));
+          out.push('<blockquote><p>' + inline(q.join(' '), base) + '</p></blockquote>'); continue;
+        }
+        if (/^\s*([-*]|\d+\.)\s+/.test(line)) {
+          var ordered = /^\s*\d+\./.test(line), items = [];
+          while (i < lines.length && /^\s*([-*]|\d+\.)\s+/.test(lines[i])) items.push('<li>' + inline(lines[i++].replace(/^\s*([-*]|\d+\.)\s+/, ''), base) + '</li>');
+          out.push((ordered ? '<ol>' : '<ul>') + items.join('') + (ordered ? '</ol>' : '</ul>')); continue;
+        }
+        if (/^\s*$/.test(line)) { i++; continue; }
+        var buf = [];
+        while (i < lines.length && !/^\s*$/.test(lines[i]) && !/^(#{1,3}\s|```|>\s?|!\[|\s*([-*]|\d+\.)\s+)/.test(lines[i])) buf.push(lines[i++]);
+        if (buf.length) out.push('<p>' + inline(buf.join(' '), base) + '</p>');
+      }
+      return out.join('\n');
+    }
+
+    function folderSvg(color) {
+      return '<svg viewBox="0 0 68 56" aria-hidden="true"><path d="M4 12a6 6 0 0 1 6-6h15l7 7h26a6 6 0 0 1 6 6v27a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z" fill="' + color + '"/>' +
+        '<path d="M4 22h60v24a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z" fill="#fff" opacity="0.3"/></svg>';
+    }
+    function noteSvg() {
+      return '<svg viewBox="0 0 68 56" aria-hidden="true"><path d="M17 4h26l10 10v34a4 4 0 0 1-4 4H17a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" fill="#FFFFFF"/>' +
+        '<path d="M43 4v10h10" fill="#BAB9F6"/><path d="M21 24h24M21 31h24M21 38h15" stroke="#1A1B4B" stroke-width="2.5" stroke-linecap="round"/></svg>';
+    }
+    function addIcon(html, label, sub, onOpen) {
+      var li = document.createElement('li'), b = document.createElement('button');
+      b.type = 'button'; b.className = 'icon';
+      b.innerHTML = html + '<span>' + esc(label) + '</span>' + (sub ? '<small>' + esc(sub) + '</small>' : '');
+      b.addEventListener('click', function () { onOpen(b); });
+      li.appendChild(b); iconsEl.appendChild(li);
+    }
+
+    function focusWin(w, quiet) {
+      w.el.style.zIndex = ++zTop;
+      wins.splice(wins.indexOf(w), 1); wins.push(w);
+      if (!quiet) setHash(w.route);
+    }
+    function closeWin(w) {
+      var i = wins.indexOf(w); if (i < 0) return;
+      wins.splice(i, 1); w.el.remove();
+      var top = wins[wins.length - 1];
+      setHash(top ? top.route : '');
+      if (top) top.el.focus(); else if (w.opener && document.contains(w.opener)) w.opener.focus();
+    }
+    function openWin(route, title, color, size, opener) {
+      var existing = wins.filter(function (w) { return w.route === route; })[0];
+      if (existing) { focusWin(existing); existing.el.focus(); return null; }
+      var el = document.createElement('section');
+      el.className = 'win'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', title); el.tabIndex = -1;
+      el.innerHTML = '<header class="win-bar"><span class="win-dot" style="background:' + color + '"></span><span class="win-title">' + esc(title) + '</span>' +
+        '<button class="win-close" type="button" aria-label="Close ' + esc(title) + '">' + (phone.matches ? 'Back' : 'Close') + '</button></header><div class="win-body"></div>';
+      var sw = stage.clientWidth, sh = stage.clientHeight, n = wins.length;
+      var wdt = Math.min(size.w, sw - 32), hgt = Math.min(size.h, sh - 32);
+      var x = Math.max(16, Math.min(sw - wdt - 16, sw * size.x - wdt / 2 + (n % 5) * 26));
+      var y = Math.max(14, Math.min(sh - hgt - 14, 18 + (n % 5) * 22));
+      el.style.width = wdt + 'px'; el.style.height = hgt + 'px';
+      var w = { el: el, route: route, x: x, y: y, opener: opener, body: el.querySelector('.win-body') };
+      el.style.transform = 'translate(' + x + 'px,' + y + 'px)';
+      layer.appendChild(el); wins.push(w);
+      el.style.zIndex = ++zTop;
+      el.querySelector('.win-close').addEventListener('click', function () { closeWin(w); });
+      el.addEventListener('pointerdown', function () { if (wins[wins.length - 1] !== w) focusWin(w); }, true);
+      drag(w, el.querySelector('.win-bar'));
+      setHash(route);
+      el.focus();
+      return w;
+    }
+    function drag(w, bar) {
+      var sx, sy, ox, oy, on = false;
+      bar.addEventListener('pointerdown', function (e) {
+        if (phone.matches || e.target.closest('.win-close') || e.button > 0) return;
+        on = true; sx = e.clientX; sy = e.clientY; ox = w.x; oy = w.y;
+        bar.setPointerCapture(e.pointerId); w.el.classList.add('dragging');
+      });
+      bar.addEventListener('pointermove', function (e) {
+        if (!on) return;
+        w.x = Math.max(80 - w.el.offsetWidth, Math.min(stage.clientWidth - 80, ox + e.clientX - sx));
+        w.y = Math.max(0, Math.min(stage.clientHeight - 48, oy + e.clientY - sy));
+        w.el.style.transform = 'translate(' + w.x + 'px,' + w.y + 'px)';
+      });
+      function end() { on = false; w.el.classList.remove('dragging'); }
+      bar.addEventListener('pointerup', end); bar.addEventListener('pointercancel', end);
+    }
+
+    function fileList(posts, f, skipPath) {
+      var ul = document.createElement('ul'); ul.className = 'files';
+      posts.forEach(function (p) {
+        if (p.path === skipPath) return;
+        var li = document.createElement('li'), b = document.createElement('button');
+        b.type = 'button'; b.className = 'file';
+        b.innerHTML = '<b>' + esc(p.title) + '</b>' + (p.date ? '<i>' + esc(niceDate(p.date)) + '</i>' : '') + (p.summary ? '<em>' + esc(p.summary) + '</em>' : '');
+        b.addEventListener('click', function () { openPost(p.path, b); });
+        li.appendChild(b); ul.appendChild(li);
+      });
+      return ul;
+    }
+    function openFolder(f, opener) {
+      var w = openWin('/' + f.name, f.label, f.color, { w: 480, h: 560, x: 0.5 }, opener);
+      if (!w) return;
+      w.body.innerHTML = '<p class="note">Opening…</p>';
+      loadFolder(f).then(function (posts) {
+        w.body.innerHTML = '';
+        if (!posts.length) { w.body.innerHTML = '<p class="note">Nothing in this folder yet.</p>'; return; }
+        w.body.appendChild(fileList(posts, f, null));
+      });
+    }
+    function folderOf(path) { return folders.filter(function (x) { return x.paths.indexOf(path) >= 0; })[0] || null; }
+    function openPost(path, opener) {
+      var f = folderOf(path), route = '/' + path.replace(/\.md$/, '');
+      getText(path).then(function (t) {
+        var p = parsePost(t, path);
+        var w = openWin(route, p.title, f ? f.color : '#BAB9F6', { w: 860, h: 900, x: 0.6 }, opener);
+        if (!w) return;
+        var base = POSTS + path.replace(/[^/]*$/, '');
+        var meta = [f ? f.label : '', p.date ? niceDate(p.date) : ''].filter(Boolean).join(', ');
+        w.body.innerHTML = '<article class="post">' + (meta ? '<p class="post-meta">' + esc(meta) + '</p>' : '') +
+          '<h1>' + esc(p.title) + '</h1>' + markdown(p.body, base) + '</article>';
+        if (!f) return;
+        loadFolder(f).then(function (posts) {
+          if (posts.length < 2) return;
+          var more = document.createElement('div'); more.className = 'more';
+          more.innerHTML = '<h2>More in ' + esc(f.label) + '</h2>';
+          more.appendChild(fileList(posts, f, path));
+          w.body.appendChild(more);
+        });
+      }, function () { statusEl.textContent = 'That note could not be found.'; });
+    }
+
+    var settingHash = false;
+    function setHash(route) {
+      if (window.BLOG_NO_HASH) return;
+      var h = route ? '#' + route : '';
+      if ((location.hash || '') === h) return;
+      settingHash = true;
+      try {
+        if (h) location.hash = h;
+        else history.pushState(null, '', location.pathname + location.search);
+      } catch (e) { try { location.hash = h; } catch (e2) {} }
+      setTimeout(function () { settingHash = false; }, 0);
+    }
+    function follow() {
+      var route = '';
+      try { route = decodeURIComponent((location.hash || '').replace(/^#/, '')); } catch (e) {}
+      if (!route || route === '/') return;
+      var parts = route.replace(/^\//, '').split('/');
+      var f = folders.filter(function (x) { return x.name === parts[0]; })[0];
+      if (parts.length === 1 && f) return openFolder(f, null);
+      var path = parts.join('/') + '.md';
+      if (notes.indexOf(path) >= 0 || (f && f.paths.indexOf(path) >= 0)) openPost(path, null);
+    }
+    window.addEventListener('hashchange', function () { if (!settingHash) follow(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && wins.length) closeWin(wins[wins.length - 1]); });
+    function relabel() { wins.forEach(function (w) { w.el.querySelector('.win-close').textContent = phone.matches ? 'Back' : 'Close'; }); }
+    if (phone.addEventListener) phone.addEventListener('change', relabel);
+
+    getText('index.txt').then(function (txt) {
+      txt.split('\n').forEach(function (line) {
+        line = line.replace(/#.*$/, '').trim();
+        var emptyFolder = /^[^\/]+\/$/.test(line);
+        if (!emptyFolder && !/\.md$/.test(line)) return;
+        var parts = line.split('/');
+        if (!emptyFolder && parts.length === 1) { notes.push(line); return; }
+        var f = folders.filter(function (x) { return x.name === parts[0]; })[0];
+        if (!f) { f = { name: parts[0], label: pretty(parts[0]), paths: [], color: COLORS[folders.length % COLORS.length] }; folders.push(f); }
+        if (!emptyFolder) f.paths.push(line);
+      });
+      folders.forEach(function (f) {
+        addIcon(folderSvg(f.color), f.label, f.paths.length ? f.paths.length + (f.paths.length === 1 ? ' note' : ' notes') : 'No notes yet', function (b) { openFolder(f, b); });
+      });
+      notes.forEach(function (n) { addIcon(noteSvg(), pretty(n), '', function (b) { openPost(n, b); }); });
+      follow();
+    }, function () {
+      statusEl.textContent = 'The list of notes could not be loaded.';
+    });
+  })();
+</script>
+</body>
+</html>
